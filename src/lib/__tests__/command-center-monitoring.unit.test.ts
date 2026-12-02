@@ -1,4 +1,5 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
+import { createElement } from 'react';
 import { NextRequest } from 'next/server';
 import { renderToStaticMarkup } from 'react-dom/server';
 
@@ -227,11 +228,22 @@ describe('GET /api/cron/synthetic-checks with the monitoring tables missing', as
 // ---- 4. dashboard never shows healthy without data ------------------------------
 
 async function renderDashboard() {
-  const { default: Page } = await import('@/app/dashboard/command-center/page');
-  return renderToStaticMarkup(await Page());
+  const { loadCommandCenterSnapshot } = await import('@/lib/command-center-snapshot');
+  const { CommandCenterPanels } = await import('@/app/dashboard/command-center/CommandCenterView');
+  const snapshot = await loadCommandCenterSnapshot();
+  return renderToStaticMarkup(createElement(CommandCenterPanels, { snapshot }));
 }
 
 describe('/dashboard/command-center', () => {
+  it('the page shell does not read monitoring tables before sign-in', async () => {
+    const { default: Page } = await import('@/app/dashboard/command-center/page');
+    const html = renderToStaticMarkup(createElement(Page));
+    expect(html).toContain('Loading command center');
+    expect(html).not.toContain('1/1 UP');
+    expect(html).not.toContain('MONITORING UNAVAILABLE');
+    expect(db.calls.map((c) => c.table)).toEqual([]);
+  });
+
   it('stores missing → MONITORING UNAVAILABLE, banner, no healthy pill', async () => {
     db.respond = (t) => missing(t);
     const html = await renderDashboard();
