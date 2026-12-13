@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getExpiringContracts, ContractAward } from '@/lib/sam';
+import { summarizeReportedCompetition } from '@/lib/competition-label';
 
 // Simple in-memory rate limiting
 const rateLimitMap = new Map<string, { count: number; resetAt: number }>();
@@ -127,10 +128,10 @@ export async function GET(request: NextRequest) {
       numberOfBidders: contract.numberOfOffersReceived,
     }));
 
-    // Calculate summary stats
+    // Calculate summary stats. USASpending does not include bid counts, so a
+    // missing competitionLevel is "not reported" — never a real zero.
     const totalValue = allContracts.reduce((sum, c) => sum + c.currentTotalValueOfAward, 0);
-    const soleSourceCount = allContracts.filter(c => c.competitionLevel === 'sole_source').length;
-    const lowCompetitionCount = allContracts.filter(c => c.competitionLevel === 'low').length;
+    const competition = summarizeReportedCompetition(allContracts);
     const urgentCount = allContracts.filter(c => (c.daysUntilExpiration || 999) <= 90).length;
 
     return NextResponse.json({
@@ -145,8 +146,9 @@ export async function GET(request: NextRequest) {
       summary: {
         totalValue,
         totalValueFormatted: formatCurrency(totalValue),
-        soleSourceCount,
-        lowCompetitionCount,
+        soleSourceCount: competition.soleSourceCount,
+        lowCompetitionCount: competition.lowCompetitionCount,
+        competitionReported: competition.competitionReported,
         urgentCount, // Within 90 days
       },
       // Upsell message
