@@ -3,6 +3,7 @@
 import { useState, FormEvent } from 'react';
 import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
+import { competitionLabel, competitionTone, type CompetitionTone } from '@/lib/competition-label';
 
 const SITE_URL = 'https://govcongiants.com';
 const FREE_RESULTS_LIMIT = 15;
@@ -19,7 +20,7 @@ interface ContractResult {
   naicsCode: string;
   naicsDescription: string;
   state: string;
-  competitionLevel: 'sole_source' | 'low' | 'medium' | 'high';
+  competitionLevel?: 'sole_source' | 'low' | 'medium' | 'high' | null;
   numberOfBidders: number;
 }
 
@@ -31,8 +32,9 @@ interface SearchResponse {
   summary: {
     totalValue: number;
     totalValueFormatted: string;
-    soleSourceCount: number;
-    lowCompetitionCount: number;
+    soleSourceCount: number | null;
+    lowCompetitionCount: number | null;
+    competitionReported?: boolean;
     urgentCount: number;
   };
   upgrade?: {
@@ -193,17 +195,12 @@ export default function ExpiringContractsPage() {
     setNaicsCode(code);
   };
 
-  const getCompetitionBadge = (level: string) => {
-    switch (level) {
-      case 'sole_source':
-        return { bg: 'bg-purple-500/20', text: 'text-purple-400', label: 'Sole Source' };
-      case 'low':
-        return { bg: 'bg-green-500/20', text: 'text-green-400', label: 'Low Competition' };
-      case 'medium':
-        return { bg: 'bg-yellow-500/20', text: 'text-yellow-400', label: 'Medium' };
-      default:
-        return { bg: 'bg-red-500/20', text: 'text-red-400', label: 'High Competition' };
-    }
+  const badgeStyle: Record<CompetitionTone, { bg: string; text: string }> = {
+    sole_source: { bg: 'bg-purple-500/20', text: 'text-purple-400' },
+    low: { bg: 'bg-green-500/20', text: 'text-green-400' },
+    medium: { bg: 'bg-yellow-500/20', text: 'text-yellow-400' },
+    high: { bg: 'bg-red-500/20', text: 'text-red-400' },
+    unknown: { bg: 'bg-slate-500/20', text: 'text-slate-400' },
   };
 
   // JSON-LD for WebApplication with isAccessibleForFree for Google Helpful Content
@@ -387,8 +384,12 @@ export default function ExpiringContractsPage() {
                   <p className="text-sm text-slate-400">Total Value</p>
                 </div>
                 <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 text-center">
-                  <p className="text-3xl font-bold text-purple-400">{summary.soleSourceCount}</p>
-                  <p className="text-sm text-slate-400">Sole Source</p>
+                  <p className="text-3xl font-bold text-purple-400">
+                    {summary.soleSourceCount == null ? '—' : summary.soleSourceCount}
+                  </p>
+                  <p className="text-sm text-slate-400">
+                    {summary.soleSourceCount == null ? 'Sole source not reported' : 'Sole Source'}
+                  </p>
                 </div>
                 <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 text-center">
                   <p className="text-3xl font-bold text-orange-400">{summary.urgentCount}</p>
@@ -420,7 +421,9 @@ export default function ExpiringContractsPage() {
                     </thead>
                     <tbody className="divide-y divide-slate-800">
                       {results.map((contract, idx) => {
-                        const badge = getCompetitionBadge(contract.competitionLevel);
+                        const tone = competitionTone(contract.competitionLevel);
+                        const badge = badgeStyle[tone];
+                        const label = competitionLabel(contract.competitionLevel);
                         return (
                           <tr key={`${contract.contractId}-${idx}`} className="hover:bg-slate-800/30">
                             <td className="px-4 py-4">
@@ -442,7 +445,7 @@ export default function ExpiringContractsPage() {
                             </td>
                             <td className="px-4 py-4 text-center">
                               <span className={`px-2 py-1 rounded text-xs font-medium ${badge.bg} ${badge.text}`}>
-                                {badge.label}
+                                {label}
                               </span>
                             </td>
                           </tr>
