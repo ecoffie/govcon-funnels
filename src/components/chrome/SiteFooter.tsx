@@ -39,6 +39,7 @@ export default function SiteFooter() {
             <b>LEARN</b>
             <Link href="/blog">Blog</Link>
             <Link href="/guides">Guides</Link>
+            <Link href="/government-contracts">State Guides</Link>
             <Link href="/resources">Resources</Link>
             <Link href="/glossary">Glossary</Link>
             <Link href="/jobs">GovCon Jobs</Link>

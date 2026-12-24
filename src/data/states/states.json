@@ -5957,7 +5957,7 @@
           "acronym": "CSB",
           "category": "Small",
           "administeringAgency": "Maryland Department of Social and Economic Mobility (DoSEM)",
-          "summary": "State small business certification supporting participation in Maryland’s Small Business Reserve (SBR) and state procurement opportunities through eMMA.",
+          "summary": "Free three-year certification processed through eMaryland Marketplace Advantage (eMMA)—often approved in as little as one day—allowing independently owned small businesses to bid on Maryland Small Business Reserve (SBR) solicitations, where each State agency targets awarding at least 20% of total procurement dollars directly to CSB firms.",
           "officialUrl": "https://economicmobility.maryland.gov/business-certifications-programs/certified-small-business-csb-certification",
           "source": {
             "sourceName": "Maryland DoSEM — CSB Certification",
@@ -5971,7 +5971,7 @@
           "acronym": "MBE",
           "category": "Minority",
           "administeringAgency": "Maryland DoSEM / Maryland Department of Transportation (MDOT)",
-          "summary": "State certification for socially and economically disadvantaged minority- and women-owned firms competing under Maryland’s statewide MBE procurement participation goals.",
+          "summary": "Free state certification for businesses at least 51% owned and controlled by socially and economically disadvantaged minority or women owners; Maryland Contract Entities work toward a 29% statewide MBE participation goal spanning state agencies, public universities, and public school construction.",
           "officialUrl": "https://economicmobility.maryland.gov/business-certifications-programs/minority-business-enterprise-mbe-certification",
           "source": {
             "sourceName": "Maryland DoSEM — MBE Certification",
@@ -5985,7 +5985,7 @@
           "acronym": "VSBE",
           "category": "Veteran",
           "administeringAgency": "Maryland Department of Social and Economic Mobility (DoSEM)",
-          "summary": "State certification for veteran-owned small businesses pursuing designated VSBE subcontracting and prime contracting goals across Maryland state agencies.",
+          "summary": "Free three-year certification through eMMA for small businesses at least 51% owned and controlled by veterans; Maryland’s VSBE program sets a statewide goal of at least 3% of State procurement dollars across more than 50 participating State agencies and units.",
           "officialUrl": "https://economicmobility.maryland.gov/business-certifications-programs/veteran-owned-small-business-enterprise-vsbe-certification",
           "source": {
             "sourceName": "Maryland DoSEM — VSBE Certification",
@@ -6011,7 +6011,7 @@
       ]
     },
     "apexAccelerators": {
-      "overview": "Maryland APEX Accelerator is headquartered at the University of Maryland in College Park and operates partner counseling locations in Annapolis (Anne Arundel County EDC), Bowie (Bowie City Hall Economic Development), and Columbia (Howard County EDA).",
+      "overview": "Founded in 2002 and headquartered at the University of Maryland in College Park, Maryland APEX Accelerator delivers no-cost virtual and in-person procurement counseling, workshops, and electronic bid matching across partner sites in Annapolis (Anne Arundel County EDC), Bowie (Bowie City Hall Economic Development), and Columbia (Howard County EDA).",
       "nationalDirectoryUrl": "https://www.apexaccelerators.us/",
       "stateProgramUrl": "https://www.marylandapex.org/",
       "offices": [
@@ -9588,7 +9588,7 @@
           "acronym": "ESB",
           "category": "Small",
           "administeringAgency": "Colorado Department of Transportation (CDOT)",
-          "summary": "Race- and gender-neutral state certification designed to help Colorado small businesses build capacity and compete for CDOT construction, engineering, and transportation-related contracts.",
+          "summary": "Race- and gender-neutral state certification helping small businesses transition into CDOT prime contracting and engineering consulting, offering exclusive access to CDOT’s ESB Mentor-Protégé Program, occasional ESB-restricted contracts, and incentive points on consultant proposals.",
           "officialUrl": "https://www.codot.gov/business/civilrights/smallbusiness/esb",
           "source": {
             "sourceName": "CDOT — Emerging Small Business (ESB) Program",
@@ -9602,7 +9602,7 @@
           "acronym": "DBE",
           "category": "Disadvantaged",
           "administeringAgency": "Colorado Department of Transportation (CDOT) / Colorado UCP",
-          "summary": "Federally backed certification administered statewide by CDOT for socially and economically disadvantaged small businesses competing on federally funded highway, transit, and aviation projects in Colorado.",
+          "summary": "USDOT-backed certification administered statewide by CDOT on behalf of FHWA and FTA for federally funded highway, transit, and aviation projects—operating under CDOT’s 12.48% FHWA DBE goal (FFY 2025–2027) and 2.67% FTA DBE goal (FFY 2026–2028).",
           "officialUrl": "https://www.codot.gov/business/civilrights/smallbusiness/dbe",
           "source": {
             "sourceName": "CDOT — Disadvantaged Business Enterprise (DBE) Program",
@@ -9614,7 +9614,7 @@
       ]
     },
     "apexAccelerators": {
-      "overview": "Colorado APEX Accelerators operates six NAPEX-listed offices statewide, headquartered in Colorado Springs with regional and satellite offices in Aurora, Fort Collins, Golden, Grand Junction, and Westminster.",
+      "overview": "Colorado APEX Accelerators partners with universities and economic development groups across six NAPEX-listed offices—headquartered in Colorado Springs with Front Range and Western Slope counseling centers in Aurora, Fort Collins, Golden, Grand Junction, and Westminster—providing no-cost one-on-one acquisition mentoring and bid training.",
       "nationalDirectoryUrl": "https://www.apexaccelerators.us/",
       "stateProgramUrl": "https://www.coloradoapex.org/",
       "offices": [
