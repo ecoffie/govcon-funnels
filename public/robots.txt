@@ -9,5 +9,6 @@ Disallow: /internal
 Disallow: /internal/
 Disallow: /api/
 
-# Sitemap
+# Sitemaps
 Sitemap: https://govcongiants.com/sitemap.xml
+Sitemap: https://govcongiants.com/government-contracts/sitemap.xml

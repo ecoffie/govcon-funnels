@@ -161,6 +161,8 @@ export const guide: GuideData = {
         <p>If you perform service contracts, SAM.gov provides Service Contract Act wage determinations that specify minimum wages and fringe benefits for workers on government contracts in specific geographic areas. These are critical for accurate pricing on service contracts.</p>
         <p><strong>Entity Information Search</strong></p>
         <p>Search for other registered entities to find potential teaming partners, verify competitor registrations, or research companies you might subcontract with. This is a valuable tool for building your government contracting network.</p>
+        <p><strong>Pair SAM.gov With Your State Vendor Portal</strong></p>
+        <p>Once your federal SAM.gov registration is active, register in your state procurement system to compete for state-funded awards alongside federal contracts. See our <a href="/government-contracts">state contracting hub</a> for official registration portals and free APEX Accelerator counseling in <a href="/government-contracts/florida">Florida</a>, <a href="/government-contracts/texas">Texas</a>, <a href="/government-contracts/georgia">Georgia</a>, <a href="/government-contracts/virginia">Virginia</a>, <a href="/government-contracts/maryland">Maryland</a>, <a href="/government-contracts/california">California</a>, <a href="/government-contracts/ohio">Ohio</a>, <a href="/government-contracts/alabama">Alabama</a>, <a href="/government-contracts/colorado">Colorado</a>, and <a href="/government-contracts/louisiana">Louisiana</a>.</p>
       `,
     },
   ],
