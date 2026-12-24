@@ -178,13 +178,15 @@ const EPISODE_VIDEO_IDS: Record<string, string> = {
 const SIGNUP_EPISODES = ['ep01', 'ep02', 'ep03', 'ep04', 'ep05', 'ep06', 'ep07', 'ep08', 'ep09', 'ep10'];
 
 export async function getYoutubeSignups(): Promise<Record<string, number> | null> {
-  const url = process.env.GETMINDY_SUPABASE_URL;
-  const key = process.env.GETMINDY_SUPABASE_SERVICE_ROLE_KEY;
+  const url = (process.env.GETMINDY_SUPABASE_URL || '').trim().replace(/\/+$/, '');
+  const key = (process.env.GETMINDY_SUPABASE_SERVICE_ROLE_KEY || '').trim();
   if (!url || !key) return null;
   try {
+    // Supabase's new secret keys (sb_secret_...) are not JWTs and must be sent
+    // in the `apikey` header rather than `Authorization: Bearer`.
     const r = await fetch(
       `${url}/rest/v1/leads?utm_content=in.(${SIGNUP_EPISODES.join(',')})&select=utm_content`,
-      { headers: { apikey: key, Authorization: `Bearer ${key}` } },
+      { headers: { apikey: key } },
     );
     if (!r.ok) return null;
     const rows = (await r.json()) as Array<{ utm_content: string | null }>;
