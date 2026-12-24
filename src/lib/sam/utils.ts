@@ -141,17 +141,19 @@ function markKeyThrottled(apiKey: string, untilTimestamp: number): void {
   console.log(`[SAM API] Key ${apiKey.slice(0, 10)}... throttled until ${new Date(untilTimestamp).toISOString()}`);
 }
 
-// Supabase client for caching
+// Supabase client for caching (server-only)
 function getSupabaseClient() {
-  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  const url = (process.env.NEXT_PUBLIC_SUPABASE_URL || process.env.SUPABASE_URL || '').trim();
+  const key = (process.env.SUPABASE_SERVICE_ROLE_KEY || '').trim();
 
   if (!url || !key) {
     console.warn('Supabase not configured for SAM API caching');
     return null;
   }
 
-  return createClient(url, key);
+  return createClient(url, key, {
+    auth: { persistSession: false, autoRefreshToken: false },
+  });
 }
 
 /**
