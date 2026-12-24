@@ -169,6 +169,24 @@ export const guide: GuideData = {
         <p>Large prime contractors often need HUBZone subcontractors to meet their small business subcontracting plan goals. Position your firm as a reliable HUBZone subcontractor to build past performance and revenue while developing your capabilities for prime contracts.</p>
       `,
     },
+    {
+      heading: 'HUBZone Counties and Contracting Guides by State',
+      content: `
+        <p>While this page is your central guide to HUBZone eligibility and the official SBA map, you can also review county-by-county SBA HUBZone lists, state vendor portals, and local APEX Accelerators in our <a href="/government-contracts">state-by-state government contracting directory</a>:</p>
+        <ul>
+          <li><a href="/government-contracts/florida">Florida government contracts &amp; HUBZone counties</a></li>
+          <li><a href="/government-contracts/texas">Texas government contracts &amp; HUBZone counties</a></li>
+          <li><a href="/government-contracts/georgia">Georgia government contracts &amp; HUBZone counties</a></li>
+          <li><a href="/government-contracts/virginia">Virginia government contracts &amp; HUBZone counties</a></li>
+          <li><a href="/government-contracts/maryland">Maryland government contracts &amp; HUBZone counties</a></li>
+          <li><a href="/government-contracts/california">California government contracts &amp; HUBZone counties</a></li>
+          <li><a href="/government-contracts/ohio">Ohio government contracts &amp; HUBZone counties</a></li>
+          <li><a href="/government-contracts/alabama">Alabama government contracts &amp; HUBZone counties</a></li>
+          <li><a href="/government-contracts/colorado">Colorado government contracts &amp; HUBZone counties</a></li>
+          <li><a href="/government-contracts/louisiana">Louisiana government contracts &amp; HUBZone parishes</a></li>
+        </ul>
+      `,
+    },
   ],
   faqs: [
     {

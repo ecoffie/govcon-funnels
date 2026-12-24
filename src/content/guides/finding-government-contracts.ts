@@ -122,6 +122,7 @@ export const guide: GuideData = {
           <li><strong>What's the evaluation criteria?</strong> If it's Lowest Price Technically Acceptable (LPTA), you need to be the cheapest. If it's best value, you can compete on quality. Know which game you're playing.</li>
         </ul>
         <p>Create a simple <strong>bid/no-bid scorecard</strong> with weighted criteria. Score every opportunity objectively before committing resources. Most experienced contractors pursue only 20-30% of the opportunities they review, and their win rates are dramatically higher as a result.</p>
+        <p>To see which federal agencies obligate the most contract dollars by place of performance in your state—plus state procurement portals and local APEX Accelerators—browse our <a href="/government-contracts">government contracts by state directory</a> covering <a href="/government-contracts/virginia">Virginia</a>, <a href="/government-contracts/texas">Texas</a>, <a href="/government-contracts/california">California</a>, <a href="/government-contracts/maryland">Maryland</a>, <a href="/government-contracts/florida">Florida</a>, <a href="/government-contracts/alabama">Alabama</a>, <a href="/government-contracts/colorado">Colorado</a>, <a href="/government-contracts/georgia">Georgia</a>, <a href="/government-contracts/ohio">Ohio</a>, and <a href="/government-contracts/louisiana">Louisiana</a>.</p>
       `,
     },
   ],
