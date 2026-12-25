@@ -91,21 +91,6 @@ const comparisonData = [
   },
 ];
 
-const testimonials = [
-  {
-    quote: "FedScout's free tier was great to start, but we quickly outgrew it. GovCon Giants gives us way more data and intelligence for the price.",
-    author: "Founder, 8(a) Professional Services",
-  },
-  {
-    quote: "The SBLO contacts and agency pain points are game-changers. FedScout doesn't have anything close to this level of actionable intelligence.",
-    author: "BD Manager, Small IT Contractor",
-  },
-  {
-    quote: "We switched from FedScout Pro to Mindy Pro. For $50 more per month, we get 10x the features. The forecast database alone is worth it.",
-    author: "Owner, SDVOSB Construction Firm",
-  },
-];
-
 export default function FedScoutComparisonPage() {
   return (
     <main className="min-h-screen bg-slate-950">
@@ -297,24 +282,6 @@ export default function FedScoutComparisonPage() {
                 Track opportunities from discovery to award. Set reminders, add notes, and manage your entire BD pipeline in one place.
               </p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="py-16 px-6 bg-slate-900/50">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-white text-center mb-12">
-            What FedScout Users Say After Switching
-          </h2>
-
-          <div className="grid md:grid-cols-3 gap-6">
-            {testimonials.map((t, i) => (
-              <div key={i} className="bg-slate-900 border border-slate-800 rounded-xl p-6">
-                <blockquote className="text-slate-300 mb-4">&ldquo;{t.quote}&rdquo;</blockquote>
-                <div className="text-sm text-slate-500">— {t.author}</div>
-              </div>
-            ))}
           </div>
         </div>
       </section>

@@ -86,21 +86,6 @@ const comparisonData = [
   },
 ];
 
-const testimonials = [
-  {
-    quote: "Federal Compass is great for data, but it doesn't tell me what agencies actually need. The pain points database changed how we position.",
-    author: "BD Director, SDVOSB Technology Firm",
-  },
-  {
-    quote: "We tried Federal Compass but the per-user pricing killed us. With 8 people needing access, GovCon Giants saves us thousands.",
-    author: "CEO, 8(a) Professional Services",
-  },
-  {
-    quote: "The AI briefings surface opportunities I would have missed. Federal Compass gave me data; this gives me action items.",
-    author: "Capture Manager, Small Defense Contractor",
-  },
-];
-
 export default function FederalCompassComparisonPage() {
   return (
     <main className="min-h-screen bg-slate-950">
@@ -355,24 +340,6 @@ export default function FederalCompassComparisonPage() {
                 Their penetration analysis tools help identify market expansion opportunities. Strong for strategic planning.
               </p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="py-16 px-6 bg-slate-900/50">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-white text-center mb-12">
-            Why Contractors Choose Us
-          </h2>
-
-          <div className="grid md:grid-cols-3 gap-6">
-            {testimonials.map((t, i) => (
-              <div key={i} className="bg-slate-900 border border-slate-800 rounded-xl p-6">
-                <blockquote className="text-slate-300 mb-4">&ldquo;{t.quote}&rdquo;</blockquote>
-                <div className="text-sm text-slate-500">— {t.author}</div>
-              </div>
-            ))}
           </div>
         </div>
       </section>

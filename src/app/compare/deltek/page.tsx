@@ -91,21 +91,6 @@ const comparisonData = [
   },
 ];
 
-const testimonials = [
-  {
-    quote: "I was paying $8,000/year for GovWin. Switched to GovCon Giants and I'm getting 90% of what I need for $1,800/year. No brainer.",
-    author: "Owner, 8(a) IT Services Company",
-  },
-  {
-    quote: "The agency pain points alone are worth the subscription. GovWin never gave me that level of actionable intelligence.",
-    author: "BD Director, Small Defense Contractor",
-  },
-  {
-    quote: "As a small business, I couldn't justify GovWin's pricing. Mindy Pro gives me what I need to compete without breaking the bank.",
-    author: "Founder, SDVOSB Professional Services",
-  },
-];
-
 export default function DeltekComparisonPage() {
   return (
     <main className="min-h-screen bg-slate-950">
@@ -143,7 +128,7 @@ export default function DeltekComparisonPage() {
 
           <p className="text-xl text-slate-400 mb-8 max-w-2xl mx-auto">
             Get <span className="text-green-400 font-semibold">80% of the features</span> at{' '}
-            <span className="text-green-400 font-semibold">2% of the cost</span>.
+            <span className="text-green-400 font-semibold">about 30% of the cost</span>.
             Built for small businesses who want to win government contracts without enterprise pricing.
           </p>
 
@@ -250,24 +235,6 @@ export default function DeltekComparisonPage() {
                 SBLO contacts, set-aside filters, and features designed for small contractors — not billion-dollar primes.
               </p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="py-16 px-6 bg-slate-900/50">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-white text-center mb-12">
-            What Switchers Say
-          </h2>
-
-          <div className="grid md:grid-cols-3 gap-6">
-            {testimonials.map((t, i) => (
-              <div key={i} className="bg-slate-900 border border-slate-800 rounded-xl p-6">
-                <blockquote className="text-slate-300 mb-4">&ldquo;{t.quote}&rdquo;</blockquote>
-                <div className="text-sm text-slate-500">— {t.author}</div>
-              </div>
-            ))}
           </div>
         </div>
       </section>

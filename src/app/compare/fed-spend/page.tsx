@@ -101,21 +101,6 @@ const comparisonData = [
   },
 ];
 
-const testimonials = [
-  {
-    quote: "Fed-Spend has great AI features, but we needed more data. The SBLO contacts and agency pain points in GovCon Giants give us a massive competitive advantage.",
-    author: "Capture Manager, Professional Services Firm",
-  },
-  {
-    quote: "We tried Fed-Spend but found the contractor database lacking. GovCon Giants has 3,500+ contractors and way more comprehensive forecasts.",
-    author: "Owner, 8(a) Construction Company",
-  },
-  {
-    quote: "The combination of opportunity alerts, forecasts, and actual contact info for SBLOs made GovCon Giants the clear winner for us.",
-    author: "BD Director, Small Defense Contractor",
-  },
-];
-
 export default function FedSpendComparisonPage() {
   return (
     <main className="min-h-screen bg-slate-950">
@@ -307,24 +292,6 @@ export default function FedSpendComparisonPage() {
                 Research competitors, find teaming partners, and identify incumbents. Includes past performance and contract history not available in Fed-Spend.
               </p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="py-16 px-6 bg-slate-900/50">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-white text-center mb-12">
-            What Users Say After Switching
-          </h2>
-
-          <div className="grid md:grid-cols-3 gap-6">
-            {testimonials.map((t, i) => (
-              <div key={i} className="bg-slate-900 border border-slate-800 rounded-xl p-6">
-                <blockquote className="text-slate-300 mb-4">&ldquo;{t.quote}&rdquo;</blockquote>
-                <div className="text-sm text-slate-500">— {t.author}</div>
-              </div>
-            ))}
           </div>
         </div>
       </section>

@@ -7,7 +7,8 @@ import sitemap from '@/app/sitemap';
  * The software comparison pages sell Mindy. In December 2026 they still called the product
  * "GovCon Giants", promised unlimited seats on a one-user plan, showed the old $499 Team price,
  * and sent "pricing" clicks to /pricing, which redirects to the coaching page.
- * Customer quotes are excluded: their wording belongs to the customer.
+ * Six pages also carried three customer quotes each with no name and no source. They were removed;
+ * a quote may only return with a named person who agreed to it.
  */
 const APP = path.resolve(__dirname, '../../app');
 const slugs = readdirSync(path.join(APP, 'compare'));
@@ -17,8 +18,7 @@ const PAGES = [
 ];
 
 const source = (page: string) =>
-  readFileSync(path.join(APP, page, 'page.tsx'), 'utf8')
-    .replace(/const testimonials = \[[\s\S]*?\n\];/, '');
+  readFileSync(path.join(APP, page, 'page.tsx'), 'utf8');
 
 describe('software comparison pages', () => {
   it.each(PAGES)('/%s is in the sitemap', async (page) => {
@@ -42,6 +42,19 @@ describe('software comparison pages', () => {
     const src = source(`compare/${slug}`);
     expect(src).toMatch(/title: 'Mindy vs /);
     expect(src).not.toContain('GovCon Giants');
+  });
+
+  it.each(PAGES)('/%s carries no unsourced customer quotes', (page) => {
+    expect(source(page)).not.toMatch(/testimonial|<blockquote|What (Users|Switchers|BD Teams|\w+ Users) Say/i);
+  });
+
+  it('cost claims match the yearly prices printed on the same page', () => {
+    const mindyYear = 149 * 12;
+    // GovWin is listed at $6,000+ a year, Bloomberg Government at $7,500 to $14,000.
+    expect(Math.round((mindyYear / 6000) * 100)).toBe(30);
+    expect(source('compare/deltek')).toContain('about 30% of the cost');
+    expect(1 - mindyYear / 7500).toBeGreaterThanOrEqual(0.75);
+    expect(source('compare/bloomberg-government')).toContain('at least 75% lower cost');
   });
 
   it('the ranking page names Mindy and says who makes it', () => {

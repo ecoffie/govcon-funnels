@@ -101,21 +101,6 @@ const comparisonData = [
   },
 ];
 
-const testimonials = [
-  {
-    quote: "The AI briefings alone justify the switch. GovTribe gave me data, GovCon Giants tells me what to do with it.",
-    author: "BD Manager, SDVOSB IT Services",
-  },
-  {
-    quote: "Agency pain points are gold for positioning. No other tool gives me that intelligence at any price.",
-    author: "Owner, 8(a) Professional Services",
-  },
-  {
-    quote: "I needed SBLO contacts to break into new agencies. GovTribe doesn't have that. Deal breaker.",
-    author: "Founder, HUBZone Contractor",
-  },
-];
-
 export default function GovTribeComparisonPage() {
   return (
     <main className="min-h-screen bg-slate-950">
@@ -308,24 +293,6 @@ export default function GovTribeComparisonPage() {
                 GovTribe has been around longer. If you need a proven track record, they have more years in market.
               </p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="py-16 px-6">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-white text-center mb-12">
-            Why Contractors Choose Us
-          </h2>
-
-          <div className="grid md:grid-cols-3 gap-6">
-            {testimonials.map((t, i) => (
-              <div key={i} className="bg-slate-900 border border-slate-800 rounded-xl p-6">
-                <blockquote className="text-slate-300 mb-4">&ldquo;{t.quote}&rdquo;</blockquote>
-                <div className="text-sm text-slate-500">— {t.author}</div>
-              </div>
-            ))}
           </div>
         </div>
       </section>

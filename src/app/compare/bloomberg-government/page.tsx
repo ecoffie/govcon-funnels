@@ -101,21 +101,6 @@ const comparisonData = [
   },
 ];
 
-const testimonials = [
-  {
-    quote: "Bloomberg Government is amazing for policy tracking, but we needed BD tools. GovCon Giants gave us everything we needed for contract pursuit at a fraction of the price.",
-    author: "Director of Capture, Professional Services Firm",
-  },
-  {
-    quote: "BGOV was costing us $10K/year and we were only using 20% of it. Mindy Pro has the exact features we need for $1,800/year.",
-    author: "Owner, 8(a) IT Services Company",
-  },
-  {
-    quote: "The SBLO contacts and agency pain points alone are worth more than what we pay. BGOV didn't have anything like this.",
-    author: "BD Manager, Small Defense Contractor",
-  },
-];
-
 export default function BloombergGovernmentComparisonPage() {
   return (
     <main className="min-h-screen bg-slate-950">
@@ -200,7 +185,7 @@ export default function BloombergGovernmentComparisonPage() {
 
           <p className="text-xl text-slate-400 mb-8 max-w-2xl mx-auto">
             <span className="text-green-400 font-semibold">BD-focused intelligence</span> at{' '}
-            <span className="text-green-400 font-semibold">98% lower cost</span>.
+            <span className="text-green-400 font-semibold">at least 75% lower cost</span>.
             Built for small businesses who need contract opportunities, not policy analysis.
           </p>
 
@@ -307,24 +292,6 @@ export default function BloombergGovernmentComparisonPage() {
                 Set-aside filters, small business officers database, and pricing designed for companies under $50M — not Fortune 500 primes.
               </p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="py-16 px-6 bg-slate-900/50">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-white text-center mb-12">
-            What BD Teams Say
-          </h2>
-
-          <div className="grid md:grid-cols-3 gap-6">
-            {testimonials.map((t, i) => (
-              <div key={i} className="bg-slate-900 border border-slate-800 rounded-xl p-6">
-                <blockquote className="text-slate-300 mb-4">&ldquo;{t.quote}&rdquo;</blockquote>
-                <div className="text-sm text-slate-500">— {t.author}</div>
-              </div>
-            ))}
           </div>
         </div>
       </section>
