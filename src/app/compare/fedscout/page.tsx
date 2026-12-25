@@ -3,8 +3,8 @@ import { generateSeo, SITE_URL } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
-  title: 'GovCon Giants vs FedScout [2026 Comparison] — More Data, Better Intelligence',
-  description: 'Compare Mindy to FedScout. Get agency pain points, SBLO contacts, 7,700+ forecasts, and AI briefings. More comprehensive than FedScout Free or Pro.',
+  title: 'Mindy vs FedScout [2026 Comparison] — More Data, Better Intelligence',
+  description: 'Compare Mindy to FedScout. Get agency pain points, SBLO contacts, agency forecasts, and AI briefings. More comprehensive than FedScout Free or Pro.',
   path: '/compare/fedscout',
   keywords: [
     'fedscout alternative',
@@ -51,7 +51,7 @@ const comparisonData = [
   },
   {
     feature: 'Contractor Database',
-    giants: { value: '✓', detail: '3,500+ contractors' },
+    giants: { value: '✓', detail: 'Federal contractor profiles' },
     fedscout: { value: '✓', detail: 'Available' },
   },
   {
@@ -61,7 +61,7 @@ const comparisonData = [
   },
   {
     feature: 'Forecast Intelligence',
-    giants: { value: '✓', detail: '7,700+ forecasts' },
+    giants: { value: '✓', detail: 'Agency forecasts' },
     fedscout: { value: 'Limited', detail: 'Basic forecasts' },
   },
   {
@@ -82,7 +82,7 @@ const comparisonData = [
   {
     feature: 'Premium Pricing',
     giants: { value: '$149/mo', detail: 'Mindy Pro' },
-    fedscout: { value: '$49-$99/mo', detail: 'Pro plans' },
+    fedscout: { value: '$20-$100/mo', detail: 'Pro and Growth, per company' },
   },
   {
     feature: 'Contract Length',
@@ -112,7 +112,7 @@ export default function FedScoutComparisonPage() {
       <JsonLd data={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'GovCon Giants vs FedScout Comparison',
+        name: 'Mindy vs FedScout Comparison',
         description: 'Feature and pricing comparison between Mindy and FedScout for federal contract research.',
         url: `${SITE_URL}/compare/fedscout`,
         mainEntity: {
@@ -135,42 +135,42 @@ export default function FedScoutComparisonPage() {
         mainEntity: [
           {
             '@type': 'Question',
-            name: 'How does GovCon Giants compare to FedScout Free?',
+            name: 'How does Mindy compare to FedScout Free?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Both offer free tiers with limited alerts. GovCon Giants Mindy Free includes 5 alerts/month (vs FedScout\'s 3/month), plus agency pain points preview, CAGE code lookup, and expiring contracts search. For serious BD work, Mindy Pro ($149/mo) includes unlimited alerts, AI briefings, SBLO contacts, and 7,700+ forecasts that FedScout doesn\'t offer.',
+              text: 'Both offer free tiers with limited alerts. Mindy Free includes 5 alerts/month (vs FedScout\'s 3/month), plus agency pain points preview, CAGE code lookup, and expiring contracts search. For serious BD work, Mindy Pro ($149/mo) includes unlimited alerts, AI briefings, SBLO contacts, and agency forecasts that FedScout doesn\'t offer.',
             },
           },
           {
             '@type': 'Question',
-            name: 'Is GovCon Giants more expensive than FedScout Pro?',
+            name: 'Is Mindy more expensive than FedScout Pro?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'GovCon Giants Mindy Pro is $149/month vs FedScout Pro at $49-$99/month, but you get significantly more features: 800+ SBLO contacts, 200+ agency pain points, 7,700+ forecasts, AI-powered briefings, and a built-in pipeline CRM. The additional cost provides 5-10x more intelligence.',
+              text: 'Mindy Pro is $149/month vs FedScout at $20/month (Pro) or $100/month (Growth), but you get significantly more features: 800+ SBLO contacts, 200+ agency pain points, agency forecasts, AI-powered briefings, and a built-in pipeline CRM.',
             },
           },
           {
             '@type': 'Question',
-            name: 'What does GovCon Giants have that FedScout doesn\'t?',
+            name: 'What does Mindy have that FedScout doesn\'t?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'GovCon Giants includes several unique datasets not available in FedScout: 800+ SBLO contacts with email/phone, 200+ agency pain points analysis, 7,700+ forecast opportunities, AI-powered daily briefings, and a built-in pipeline CRM to track your opportunities.',
+              text: 'Mindy includes several unique datasets not available in FedScout: 800+ SBLO contacts with email/phone, 200+ agency pain points analysis, agency forecasts, AI-powered daily briefings, and a built-in pipeline CRM to track your opportunities.',
             },
           },
           {
             '@type': 'Question',
-            name: 'Can I migrate from FedScout to GovCon Giants?',
+            name: 'Can I migrate from FedScout to Mindy?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes. Both platforms allow you to export your saved searches and tracked opportunities. You can easily recreate your filters in GovCon Giants and start receiving alerts. Contact support after signing up for migration assistance.',
+              text: 'Yes. Both platforms allow you to export your saved searches and tracked opportunities. You can easily recreate your filters in Mindy and start receiving alerts. Contact support after signing up for migration assistance.',
             },
           },
           {
             '@type': 'Question',
-            name: 'Which is better for small businesses: FedScout or GovCon Giants?',
+            name: 'Which is better for small businesses: FedScout or Mindy?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'FedScout is excellent for basic opportunity tracking at low cost. GovCon Giants is better for small businesses serious about winning contracts, offering deeper intelligence (SBLO contacts, agency pain points, comprehensive forecasts) and built-in CRM to manage your pipeline.',
+              text: 'FedScout is excellent for basic opportunity tracking at low cost. Mindy is better for small businesses serious about winning contracts, offering deeper intelligence (SBLO contacts, agency pain points, comprehensive forecasts) and built-in CRM to manage your pipeline.',
             },
           },
         ],
@@ -184,7 +184,7 @@ export default function FedScoutComparisonPage() {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-black mb-6 leading-tight">
-            <span className="text-white">GovCon Giants vs</span><br />
+            <span className="text-white">Mindy vs</span><br />
             <span className="text-red-500">FedScout</span>
           </h1>
 
@@ -197,14 +197,14 @@ export default function FedScoutComparisonPage() {
           {/* Price Comparison Banner */}
           <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto mb-8">
             <div className="bg-green-500/10 border border-green-500/30 rounded-xl p-6">
-              <div className="text-sm text-green-400 font-medium mb-1">GovCon Giants Mindy Pro</div>
+              <div className="text-sm text-green-400 font-medium mb-1">Mindy Pro</div>
               <div className="text-4xl font-black text-white">$149<span className="text-lg text-slate-400">/mo</span></div>
               <div className="text-sm text-slate-400">Unlimited alerts + AI intelligence</div>
             </div>
             <div className="bg-slate-700/30 border border-slate-600/30 rounded-xl p-6">
-              <div className="text-sm text-slate-400 font-medium mb-1">FedScout Pro</div>
-              <div className="text-4xl font-black text-white">$49<span className="text-lg text-slate-400">-$99/mo</span></div>
-              <div className="text-sm text-slate-400">Opportunity alerts only</div>
+              <div className="text-sm text-slate-400 font-medium mb-1">FedScout Pro and Growth</div>
+              <div className="text-4xl font-black text-white">$20<span className="text-lg text-slate-400">-$100/mo</span></div>
+              <div className="text-sm text-slate-400">Per company, billed monthly</div>
             </div>
           </div>
 
@@ -231,7 +231,7 @@ export default function FedScoutComparisonPage() {
                   <th className="text-left py-4 px-4 text-slate-400 font-medium">Feature</th>
                   <th className="text-center py-4 px-4 bg-green-500/5 rounded-t-lg">
                     <div className="flex items-center justify-center gap-2">
-                      <span className="text-green-400 font-bold">GovCon Giants</span>
+                      <span className="text-green-400 font-bold">Mindy</span>
                     </div>
                   </th>
                   <th className="text-center py-4 px-4">
@@ -272,7 +272,7 @@ export default function FedScoutComparisonPage() {
             Why Small Businesses Upgrade from FedScout
           </h2>
           <p className="text-slate-400 text-center mb-12 max-w-2xl mx-auto">
-            FedScout is great for basic opportunity tracking. GovCon Giants provides the intelligence you need to actually win.
+            FedScout is great for basic opportunity tracking. Mindy provides the intelligence you need to actually win.
           </p>
 
           <div className="grid md:grid-cols-3 gap-6">
@@ -280,7 +280,7 @@ export default function FedScoutComparisonPage() {
               <div className="text-4xl mb-4">📊</div>
               <h3 className="text-xl font-bold text-white mb-2">10x More Data</h3>
               <p className="text-slate-400">
-                800+ SBLO contacts, 200+ agency pain points, 7,700+ forecasts, and 5,000+ expiring contracts. FedScout gives you opportunities; we give you intelligence.
+                800+ SBLO contacts, 200+ agency pain points, agency forecasts, and 5,000+ expiring contracts. FedScout gives you opportunities; we give you intelligence.
               </p>
             </div>
             <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
@@ -332,9 +332,9 @@ export default function FedScoutComparisonPage() {
               'AI-powered daily briefings',
               '200+ agency pain points',
               '800+ SBLO contacts with email/phone',
-              '7,700+ forecast opportunities',
+              'Agency forecasts',
               '5,000+ expiring contracts',
-              '3,500+ contractor database',
+              'Contractor database',
               'Pipeline CRM to track opportunities',
               'Federal Market Assassin research tool',
               'Content Reaper proposal tool',
@@ -422,14 +422,14 @@ export default function FedScoutComparisonPage() {
             {/* Team Tier */}
             <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8">
               <div className="text-blue-400 font-semibold mb-2">MI TEAM</div>
-              <div className="text-4xl font-black text-white mb-1">$499<span className="text-lg text-slate-400">/mo</span></div>
-              <div className="text-slate-500 mb-6">Up to 5 users</div>
+              <div className="text-4xl font-black text-white mb-1">$249<span className="text-lg text-slate-400">/mo</span></div>
+              <div className="text-slate-500 mb-6">For 2 users, add up to 5</div>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-center gap-2 text-slate-400">
                   <span className="text-green-500">✓</span> Everything in Core
                 </li>
                 <li className="flex items-center gap-2 text-slate-400">
-                  <span className="text-green-500">✓</span> 5 team member seats
+                  <span className="text-green-500">✓</span> 2 to 5 team member seats
                 </li>
                 <li className="flex items-center gap-2 text-slate-400">
                   <span className="text-green-500">✓</span> Team pipeline sharing
@@ -458,33 +458,33 @@ export default function FedScoutComparisonPage() {
 
           <div className="space-y-6">
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">How does GovCon Giants compare to FedScout Free?</h3>
+              <h3 className="text-white font-semibold mb-2">How does Mindy compare to FedScout Free?</h3>
               <p className="text-slate-400">
-                Both offer free tiers with limited alerts. GovCon Giants Mindy Free includes 5 alerts/month (vs FedScout&apos;s 3/month), plus agency pain points preview, CAGE code lookup, and expiring contracts search. For serious BD work, Mindy Pro ($149/mo) includes unlimited alerts, AI briefings, SBLO contacts, and 7,700+ forecasts that FedScout doesn&apos;t offer.
+                Both offer free tiers with limited alerts. Mindy Free includes 5 alerts/month (vs FedScout&apos;s 3/month), plus agency pain points preview, CAGE code lookup, and expiring contracts search. For serious BD work, Mindy Pro ($149/mo) includes unlimited alerts, AI briefings, SBLO contacts, and agency forecasts that FedScout doesn&apos;t offer.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">Is GovCon Giants more expensive than FedScout Pro?</h3>
+              <h3 className="text-white font-semibold mb-2">Is Mindy more expensive than FedScout Pro?</h3>
               <p className="text-slate-400">
-                GovCon Giants Mindy Pro is $149/month vs FedScout Pro at $49-$99/month, but you get significantly more features: 800+ SBLO contacts, 200+ agency pain points, 7,700+ forecasts, AI-powered briefings, and a built-in pipeline CRM. The additional cost provides 5-10x more intelligence.
+                Mindy Pro is $149/month vs FedScout at $20/month (Pro) or $100/month (Growth), but you get significantly more features: 800+ SBLO contacts, 200+ agency pain points, agency forecasts, AI-powered briefings, and a built-in pipeline CRM.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">What does GovCon Giants have that FedScout doesn&apos;t?</h3>
+              <h3 className="text-white font-semibold mb-2">What does Mindy have that FedScout doesn&apos;t?</h3>
               <p className="text-slate-400">
-                GovCon Giants includes several unique datasets not available in FedScout: 800+ SBLO contacts with email/phone, 200+ agency pain points analysis, 7,700+ forecast opportunities, AI-powered daily briefings, and a built-in pipeline CRM to track your opportunities.
+                Mindy includes several unique datasets not available in FedScout: 800+ SBLO contacts with email/phone, 200+ agency pain points analysis, agency forecasts, AI-powered daily briefings, and a built-in pipeline CRM to track your opportunities.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">Can I migrate from FedScout to GovCon Giants?</h3>
+              <h3 className="text-white font-semibold mb-2">Can I migrate from FedScout to Mindy?</h3>
               <p className="text-slate-400">
-                Yes. Both platforms allow you to export your saved searches and tracked opportunities. You can easily recreate your filters in GovCon Giants and start receiving alerts. Contact support after signing up for migration assistance.
+                Yes. Both platforms allow you to export your saved searches and tracked opportunities. You can easily recreate your filters in Mindy and start receiving alerts. Contact support after signing up for migration assistance.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">Which is better for small businesses: FedScout or GovCon Giants?</h3>
+              <h3 className="text-white font-semibold mb-2">Which is better for small businesses: FedScout or Mindy?</h3>
               <p className="text-slate-400">
-                FedScout is excellent for basic opportunity tracking at low cost. GovCon Giants is better for small businesses serious about winning contracts, offering deeper intelligence (SBLO contacts, agency pain points, comprehensive forecasts) and built-in CRM to manage your pipeline.
+                FedScout is excellent for basic opportunity tracking at low cost. Mindy is better for small businesses serious about winning contracts, offering deeper intelligence (SBLO contacts, agency pain points, comprehensive forecasts) and built-in CRM to manage your pipeline.
               </p>
             </div>
           </div>

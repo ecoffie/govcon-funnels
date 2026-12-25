@@ -3,8 +3,8 @@ import { generateSeo, SITE_URL } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
-  title: 'GovCon Giants vs HigherGov [2026] — Full Feature Comparison',
-  description: 'Compare GovCon Giants to HigherGov. See how we stack up on pricing, agency intelligence, SBLO contacts, and features for small business federal contractors.',
+  title: 'Mindy vs HigherGov [2026] — Full Feature Comparison',
+  description: 'Compare Mindy to HigherGov. See how we stack up on pricing, agency intelligence, SBLO contacts, and features for small business federal contractors.',
   path: '/compare/highergov',
   keywords: [
     'highergov alternative',
@@ -20,12 +20,12 @@ const comparisonData = [
   {
     feature: 'Starting Price',
     giants: { value: '$0', detail: 'Free tier available' },
-    competitor: { value: '$500/yr', detail: 'Per user' },
+    competitor: { value: '$500/yr', detail: 'Starter, 1 user' },
   },
   {
     feature: 'Full Platform Price',
-    giants: { value: '$149/mo', detail: 'Unlimited seats' },
-    competitor: { value: '$2,500/yr', detail: 'Per user' },
+    giants: { value: '$149/mo', detail: 'Pro, 1 user' },
+    competitor: { value: '$2,500/yr', detail: 'Standard, up to 10 users' },
   },
   {
     feature: 'Opportunity Search',
@@ -54,7 +54,7 @@ const comparisonData = [
   },
   {
     feature: 'Forecast Intelligence',
-    giants: { value: '✓', detail: '7,700+ forecasts' },
+    giants: { value: '✓', detail: 'Agency forecasts' },
     competitor: { value: '✓', detail: 'Available' },
   },
   {
@@ -69,13 +69,13 @@ const comparisonData = [
   },
   {
     feature: 'Contractor Database',
-    giants: { value: '✓', detail: '3,500+ contractors' },
+    giants: { value: '✓', detail: 'Federal contractor profiles' },
     competitor: { value: '✓', detail: 'Extensive data' },
   },
   {
-    feature: 'Per-User Pricing',
-    giants: { value: '✗', detail: 'Unlimited seats' },
-    competitor: { value: '✓', detail: 'Per user charges' },
+    feature: 'Users Included',
+    giants: { value: '1 to 5', detail: 'Pro 1 user, Team 2 to 5' },
+    competitor: { value: '1 to 10', detail: 'Starter 1, Standard up to 10' },
   },
 ];
 
@@ -85,7 +85,7 @@ export default function HigherGovComparisonPage() {
       <JsonLd data={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'GovCon Giants vs HigherGov Comparison',
+        name: 'Mindy vs HigherGov Comparison',
         url: `${SITE_URL}/compare/highergov`,
       }} />
 
@@ -97,25 +97,25 @@ export default function HigherGovComparisonPage() {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-black mb-6 leading-tight">
-            <span className="text-white">GovCon Giants vs</span><br />
+            <span className="text-white">Mindy vs</span><br />
             <span className="text-purple-400">HigherGov</span>
           </h1>
 
           <p className="text-xl text-slate-400 mb-8 max-w-2xl mx-auto">
-            HigherGov has great data pages, but we offer more intelligence features at a lower price point —
-            <span className="text-green-400 font-semibold"> with no per-user charges</span>.
+            HigherGov has great data pages and a lower entry price. Mindy adds{' '}
+            <span className="text-green-400 font-semibold">daily AI briefings and agency intelligence</span>.
           </p>
 
           <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto mb-8">
             <div className="bg-green-500/10 border border-green-500/30 rounded-xl p-6">
-              <div className="text-sm text-green-400 font-medium mb-1">GovCon Giants Mindy Pro</div>
+              <div className="text-sm text-green-400 font-medium mb-1">Mindy Pro</div>
               <div className="text-4xl font-black text-white">$149<span className="text-lg text-slate-400">/mo</span></div>
-              <div className="text-sm text-slate-400">Unlimited team members</div>
+              <div className="text-sm text-slate-400">1 user, billed monthly</div>
             </div>
             <div className="bg-purple-500/10 border border-purple-500/30 rounded-xl p-6">
               <div className="text-sm text-purple-400 font-medium mb-1">HigherGov</div>
               <div className="text-4xl font-black text-white">$500-$2,500<span className="text-lg text-slate-400">/yr</span></div>
-              <div className="text-sm text-slate-400">Per user pricing</div>
+              <div className="text-sm text-slate-400">1 user, or up to 10 users</div>
             </div>
           </div>
 
@@ -141,7 +141,7 @@ export default function HigherGovComparisonPage() {
                 <tr className="border-b border-slate-800">
                   <th className="text-left py-4 px-4 text-slate-400 font-medium">Feature</th>
                   <th className="text-center py-4 px-4 bg-green-500/5">
-                    <span className="text-green-400 font-bold">GovCon Giants</span>
+                    <span className="text-green-400 font-bold">Mindy</span>
                   </th>
                   <th className="text-center py-4 px-4">
                     <span className="text-purple-400 font-bold">HigherGov</span>
@@ -153,7 +153,7 @@ export default function HigherGovComparisonPage() {
                   <tr key={row.feature} className={`border-b border-slate-800/50 ${i % 2 === 0 ? 'bg-slate-900/30' : ''}`}>
                     <td className="py-4 px-4 text-slate-300 font-medium">{row.feature}</td>
                     <td className="py-4 px-4 text-center bg-green-500/5">
-                      <div className={`font-semibold ${row.giants.value === '✓' || row.giants.value === '$0' || row.giants.value === '✗' && row.feature === 'Per-User Pricing' ? 'text-green-400' : 'text-white'}`}>
+                      <div className={`font-semibold ${row.giants.value === '✓' || row.giants.value === '$0' ? 'text-green-400' : 'text-white'}`}>
                         {row.giants.value}
                       </div>
                       <div className="text-xs text-slate-500">{row.giants.detail}</div>
@@ -182,10 +182,10 @@ export default function HigherGovComparisonPage() {
           <div className="grid md:grid-cols-2 gap-8">
             <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
               <div className="text-3xl mb-4">💰</div>
-              <h3 className="text-xl font-bold text-white mb-2">No Per-User Pricing</h3>
+              <h3 className="text-xl font-bold text-white mb-2">Pricing for Your Team</h3>
               <p className="text-slate-400">
-                HigherGov charges per user, which adds up for teams. Our Mindy Pro plan includes unlimited team members at $149/month —
-                whether you&apos;re solo or have 10 people on your BD team.
+                HigherGov costs less for most teams: $500 a year for one user, or $2,500 a year for up to 10.
+                Mindy Pro is $149 a month for one user, and Team starts at $249 a month for two.
               </p>
             </div>
             <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
@@ -241,8 +241,8 @@ export default function HigherGovComparisonPage() {
               </li>
             </ul>
             <p className="text-slate-400 mt-4">
-              If you prioritize data pages and have budget for per-user pricing, HigherGov is a reasonable option.
-              But for intelligence and value, we believe GovCon Giants delivers more.
+              If you prioritize data pages, a lower price or state and local coverage, HigherGov is a good option.
+              If you want daily AI briefings and agency intelligence for federal work, look at Mindy.
             </p>
           </div>
         </div>
@@ -273,7 +273,7 @@ export default function HigherGovComparisonPage() {
             More Intelligence. Better Price.
           </h2>
           <p className="text-xl text-slate-400 mb-8">
-            Try GovCon Giants free and see the difference for yourself.
+            Try Mindy free and see the difference for yourself.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -283,7 +283,7 @@ export default function HigherGovComparisonPage() {
               Start Free Today
             </Link>
             <Link
-              href="/pricing"
+              href="https://getmindy.ai/pricing"
               className="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all border border-slate-700"
             >
               View Pricing

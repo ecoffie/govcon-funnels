@@ -3,8 +3,8 @@ import { generateSeo, SITE_URL } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
-  title: 'GovCon Giants vs Sweetspot [2026] — AI GovCon Tools Compared',
-  description: 'Compare GovCon Giants to Sweetspot for AI-powered government contracting. Transparent pricing, SBLO contacts, and agency intelligence vs Sweetspot\'s proposal focus.',
+  title: 'Mindy vs Sweetspot [2026] — AI GovCon Tools Compared',
+  description: 'Compare Mindy to Sweetspot for AI-powered government contracting. Transparent pricing, SBLO contacts, and agency intelligence vs Sweetspot\'s proposal focus.',
   path: '/compare/sweetspot',
   keywords: [
     'sweetspot alternative',
@@ -19,7 +19,7 @@ export const metadata = generateSeo({
 const comparisonData = [
   {
     feature: 'Pricing',
-    giants: { value: '$0-$499/mo', detail: 'Transparent tiers' },
+    giants: { value: '$149/mo', detail: 'Pro, public price' },
     competitor: { value: 'Custom', detail: 'Contact for quote' },
   },
   {
@@ -49,7 +49,7 @@ const comparisonData = [
   },
   {
     feature: 'Forecast Data',
-    giants: { value: '✓', detail: '7,700+ forecasts' },
+    giants: { value: '✓', detail: 'Agency forecasts' },
     competitor: { value: '?', detail: 'Not documented' },
   },
   {
@@ -75,7 +75,7 @@ export default function SweetspotComparisonPage() {
       <JsonLd data={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'GovCon Giants vs Sweetspot Comparison',
+        name: 'Mindy vs Sweetspot Comparison',
         url: `${SITE_URL}/compare/sweetspot`,
       }} />
 
@@ -87,7 +87,7 @@ export default function SweetspotComparisonPage() {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-black mb-6 leading-tight">
-            <span className="text-white">GovCon Giants vs</span><br />
+            <span className="text-white">Mindy vs</span><br />
             <span className="text-orange-400">Sweetspot</span>
           </h1>
 
@@ -99,8 +99,8 @@ export default function SweetspotComparisonPage() {
 
           <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto mb-8">
             <div className="bg-green-500/10 border border-green-500/30 rounded-xl p-6">
-              <div className="text-sm text-green-400 font-medium mb-1">GovCon Giants</div>
-              <div className="text-4xl font-black text-white">$0-$499<span className="text-lg text-slate-400">/mo</span></div>
+              <div className="text-sm text-green-400 font-medium mb-1">Mindy</div>
+              <div className="text-4xl font-black text-white">$149<span className="text-lg text-slate-400">/mo</span></div>
               <div className="text-sm text-slate-400">Transparent, public pricing</div>
             </div>
             <div className="bg-orange-500/10 border border-orange-500/30 rounded-xl p-6">
@@ -132,7 +132,7 @@ export default function SweetspotComparisonPage() {
                 <tr className="border-b border-slate-800">
                   <th className="text-left py-4 px-4 text-slate-400 font-medium">Feature</th>
                   <th className="text-center py-4 px-4 bg-green-500/5">
-                    <span className="text-green-400 font-bold">GovCon Giants</span>
+                    <span className="text-green-400 font-bold">Mindy</span>
                   </th>
                   <th className="text-center py-4 px-4">
                     <span className="text-orange-400 font-bold">Sweetspot</span>
@@ -175,7 +175,7 @@ export default function SweetspotComparisonPage() {
 
           <div className="grid md:grid-cols-2 gap-8">
             <div className="bg-green-500/5 border border-green-500/30 rounded-xl p-6">
-              <h3 className="text-xl font-bold text-green-400 mb-4">GovCon Giants Focus</h3>
+              <h3 className="text-xl font-bold text-green-400 mb-4">Mindy Focus</h3>
               <ul className="space-y-3 text-slate-300">
                 <li className="flex items-start gap-2">
                   <span className="text-green-400 mt-1">✓</span>
@@ -281,7 +281,7 @@ export default function SweetspotComparisonPage() {
               Start Free Today
             </Link>
             <Link
-              href="/pricing"
+              href="https://getmindy.ai/pricing"
               className="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all border border-slate-700"
             >
               See All Pricing

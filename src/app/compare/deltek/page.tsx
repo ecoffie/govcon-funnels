@@ -3,7 +3,7 @@ import { generateSeo, SITE_URL } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
-  title: 'GovCon Giants vs Deltek GovWin [2026 Comparison] — 80% Features, 2% Cost',
+  title: 'Mindy vs Deltek GovWin [2026]: Price and Features Compared',
   description: 'Compare Mindy to Deltek GovWin. Get federal contract intelligence, agency pain points, and opportunity alerts at a fraction of the cost. No 12-month contracts.',
   path: '/compare/deltek',
   keywords: [
@@ -51,7 +51,7 @@ const comparisonData = [
   },
   {
     feature: 'Contractor Database',
-    giants: { value: '✓', detail: '3,500+ contractors' },
+    giants: { value: '✓', detail: 'Federal contractor profiles' },
     govwin: { value: '✓', detail: 'Extensive' },
   },
   {
@@ -61,7 +61,7 @@ const comparisonData = [
   },
   {
     feature: 'Forecast Intelligence',
-    giants: { value: '✓', detail: '7,700+ forecasts' },
+    giants: { value: '✓', detail: 'Agency forecasts' },
     govwin: { value: '✓', detail: 'Available' },
   },
   {
@@ -112,7 +112,7 @@ export default function DeltekComparisonPage() {
       <JsonLd data={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'GovCon Giants vs Deltek GovWin Comparison',
+        name: 'Mindy vs Deltek GovWin Comparison',
         description: 'Feature and pricing comparison between Mindy and Deltek GovWin for federal contract research.',
         url: `${SITE_URL}/compare/deltek`,
         mainEntity: {
@@ -137,7 +137,7 @@ export default function DeltekComparisonPage() {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-black mb-6 leading-tight">
-            <span className="text-white">GovCon Giants vs</span><br />
+            <span className="text-white">Mindy vs</span><br />
             <span className="text-red-500">Deltek GovWin</span>
           </h1>
 
@@ -150,7 +150,7 @@ export default function DeltekComparisonPage() {
           {/* Price Comparison Banner */}
           <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto mb-8">
             <div className="bg-green-500/10 border border-green-500/30 rounded-xl p-6">
-              <div className="text-sm text-green-400 font-medium mb-1">GovCon Giants Mindy Pro</div>
+              <div className="text-sm text-green-400 font-medium mb-1">Mindy Pro</div>
               <div className="text-4xl font-black text-white">$149<span className="text-lg text-slate-400">/mo</span></div>
               <div className="text-sm text-slate-400">Month-to-month, cancel anytime</div>
             </div>
@@ -184,7 +184,7 @@ export default function DeltekComparisonPage() {
                   <th className="text-left py-4 px-4 text-slate-400 font-medium">Feature</th>
                   <th className="text-center py-4 px-4 bg-green-500/5 rounded-t-lg">
                     <div className="flex items-center justify-center gap-2">
-                      <span className="text-green-400 font-bold">GovCon Giants</span>
+                      <span className="text-green-400 font-bold">Mindy</span>
                     </div>
                   </th>
                   <th className="text-center py-4 px-4">
@@ -285,9 +285,9 @@ export default function DeltekComparisonPage() {
               'AI-powered daily briefings',
               '200+ agency pain points',
               '800+ SBLO contacts with email/phone',
-              '7,700+ forecast opportunities',
+              'Agency forecasts',
               '5,000+ expiring contracts',
-              '3,500+ contractor database',
+              'Contractor database',
               'Pipeline CRM to track opportunities',
               'Federal Market Assassin research tool',
               'Content Reaper proposal tool',
@@ -375,14 +375,14 @@ export default function DeltekComparisonPage() {
             {/* Team Tier */}
             <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8">
               <div className="text-blue-400 font-semibold mb-2">MI TEAM</div>
-              <div className="text-4xl font-black text-white mb-1">$499<span className="text-lg text-slate-400">/mo</span></div>
-              <div className="text-slate-500 mb-6">Up to 5 users</div>
+              <div className="text-4xl font-black text-white mb-1">$249<span className="text-lg text-slate-400">/mo</span></div>
+              <div className="text-slate-500 mb-6">For 2 users, add up to 5</div>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-center gap-2 text-slate-400">
                   <span className="text-green-500">✓</span> Everything in Core
                 </li>
                 <li className="flex items-center gap-2 text-slate-400">
-                  <span className="text-green-500">✓</span> 5 team member seats
+                  <span className="text-green-500">✓</span> 2 to 5 team member seats
                 </li>
                 <li className="flex items-center gap-2 text-slate-400">
                   <span className="text-green-500">✓</span> Team pipeline sharing

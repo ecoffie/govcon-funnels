@@ -3,8 +3,8 @@ import { generateSeo, SITE_URL } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
-  title: 'GovCon Giants vs Federal Compass [2026 Comparison] — More Intelligence, Less Cost',
-  description: 'Compare Mindy to Federal Compass. Get AI-powered briefings, SBLO contacts, and agency pain points. Free tier available, no per-user pricing.',
+  title: 'Mindy vs Federal Compass [2026 Comparison] — Price and Features Compared',
+  description: 'Compare Mindy to Federal Compass. Get AI-powered briefings, SBLO contacts, and agency pain points. See prices by team size.',
   path: '/compare/federal-compass',
   keywords: [
     'federal compass alternative',
@@ -56,12 +56,12 @@ const comparisonData = [
   },
   {
     feature: 'Forecast Intelligence',
-    giants: { value: '✓', detail: '7,700+ forecasts' },
+    giants: { value: '✓', detail: 'Agency forecasts' },
     compass: { value: '✓', detail: 'Available' },
   },
   {
     feature: 'API Access',
-    giants: { value: 'Coming', detail: 'Q3 2026' },
+    giants: { value: 'Enterprise', detail: 'API and data feeds' },
     compass: { value: '✓', detail: '$5K-$15K/yr extra' },
   },
   {
@@ -71,12 +71,12 @@ const comparisonData = [
   },
   {
     feature: 'Pricing Model',
-    giants: { value: 'Flat rate', detail: '$149/mo all features' },
+    giants: { value: 'By plan', detail: '$149/mo for 1 user' },
     compass: { value: 'Per-user', detail: '$8-$24/user/mo' },
   },
   {
     feature: '5-User Team Cost',
-    giants: { value: '$499/mo', detail: 'Mindy Teams plan' },
+    giants: { value: '$599/mo', detail: 'Mindy Team, 5 users' },
     compass: { value: '$120-$600/mo', detail: 'Depends on tier' },
   },
   {
@@ -107,7 +107,7 @@ export default function FederalCompassComparisonPage() {
       <JsonLd data={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'GovCon Giants vs Federal Compass Comparison',
+        name: 'Mindy vs Federal Compass Comparison',
         description: 'Feature and pricing comparison between Mindy and Federal Compass for federal contract research.',
         url: `${SITE_URL}/compare/federal-compass`,
         mainEntity: {
@@ -132,7 +132,7 @@ export default function FederalCompassComparisonPage() {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-black mb-6 leading-tight">
-            <span className="text-white">GovCon Giants vs</span><br />
+            <span className="text-white">Mindy vs</span><br />
             <span className="text-purple-500">Federal Compass</span>
           </h1>
 
@@ -140,15 +140,15 @@ export default function FederalCompassComparisonPage() {
             Federal Compass has great data. We have that <em>plus</em>{' '}
             <span className="text-green-400 font-semibold">AI briefings</span>,{' '}
             <span className="text-green-400 font-semibold">agency pain points</span>, and{' '}
-            <span className="text-green-400 font-semibold">SBLO contacts</span> — without per-user pricing.
+            <span className="text-green-400 font-semibold">SBLO contacts</span>.
           </p>
 
           {/* Price Comparison Banner */}
           <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto mb-8">
             <div className="bg-green-500/10 border border-green-500/30 rounded-xl p-6">
-              <div className="text-sm text-green-400 font-medium mb-1">GovCon Giants Mindy Pro</div>
+              <div className="text-sm text-green-400 font-medium mb-1">Mindy Pro</div>
               <div className="text-4xl font-black text-white">$149<span className="text-lg text-slate-400">/mo</span></div>
-              <div className="text-sm text-slate-400">Flat rate • All features • All users</div>
+              <div className="text-sm text-slate-400">1 user • Billed monthly</div>
             </div>
             <div className="bg-purple-500/10 border border-purple-500/30 rounded-xl p-6">
               <div className="text-sm text-purple-400 font-medium mb-1">Federal Compass Premium</div>
@@ -217,10 +217,10 @@ export default function FederalCompassComparisonPage() {
       <section className="py-16 px-6">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-white text-center mb-4">
-            The Hidden Cost of Per-User Pricing
+            Price by Team Size
           </h2>
           <p className="text-slate-400 text-center mb-12 max-w-2xl mx-auto">
-            Federal Compass charges per user. As your team grows, costs multiply. We don&apos;t.
+            On seat price alone, Federal Compass costs less. Here is what each one charges.
           </p>
 
           <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8">
@@ -228,9 +228,8 @@ export default function FederalCompassComparisonPage() {
               <thead>
                 <tr className="border-b border-slate-800">
                   <th className="text-left py-4 text-slate-400 font-medium">Team Size</th>
-                  <th className="text-center py-4 text-green-400 font-bold">GovCon Giants</th>
+                  <th className="text-center py-4 text-green-400 font-bold">Mindy</th>
                   <th className="text-center py-4 text-purple-400 font-bold">Federal Compass Premium</th>
-                  <th className="text-center py-4 text-slate-400 font-medium">You Save</th>
                 </tr>
               </thead>
               <tbody>
@@ -238,31 +237,26 @@ export default function FederalCompassComparisonPage() {
                   <td className="py-4 text-slate-300">1 user</td>
                   <td className="py-4 text-center text-green-400 font-semibold">$149/mo</td>
                   <td className="py-4 text-center text-slate-300">$24/mo</td>
-                  <td className="py-4 text-center text-red-400">-$125</td>
                 </tr>
                 <tr className="border-b border-slate-800/50">
                   <td className="py-4 text-slate-300">3 users</td>
-                  <td className="py-4 text-center text-green-400 font-semibold">$149/mo</td>
+                  <td className="py-4 text-center text-green-400 font-semibold">$366/mo (Team)</td>
                   <td className="py-4 text-center text-slate-300">$72/mo</td>
-                  <td className="py-4 text-center text-red-400">-$77</td>
                 </tr>
                 <tr className="border-b border-slate-800/50 bg-green-500/5">
                   <td className="py-4 text-white font-semibold">5 users</td>
-                  <td className="py-4 text-center text-green-400 font-bold">$499/mo (Team)</td>
+                  <td className="py-4 text-center text-green-400 font-bold">$599/mo (Team)</td>
                   <td className="py-4 text-center text-slate-300">$120/mo</td>
-                  <td className="py-4 text-center text-red-400">-$379</td>
                 </tr>
                 <tr className="border-b border-slate-800/50">
                   <td className="py-4 text-slate-300">10 users</td>
-                  <td className="py-4 text-center text-green-400 font-semibold">$499/mo</td>
+                  <td className="py-4 text-center text-green-400 font-semibold">Custom quote</td>
                   <td className="py-4 text-center text-slate-300">$240/mo</td>
-                  <td className="py-4 text-center text-red-400">-$259</td>
                 </tr>
                 <tr>
                   <td className="py-4 text-slate-300">20 users</td>
-                  <td className="py-4 text-center text-green-400 font-semibold">$499/mo</td>
+                  <td className="py-4 text-center text-green-400 font-semibold">Custom quote</td>
                   <td className="py-4 text-center text-slate-300">$480/mo</td>
-                  <td className="py-4 text-center text-green-400 font-bold">+$19/mo</td>
                 </tr>
               </tbody>
             </table>
@@ -274,8 +268,8 @@ export default function FederalCompassComparisonPage() {
           <div className="mt-8 bg-amber-500/10 border border-amber-500/30 rounded-xl p-6">
             <h3 className="text-white font-semibold mb-2">💡 The Real Comparison</h3>
             <p className="text-slate-400">
-              Federal Compass looks cheaper for small teams, but you&apos;re not getting agency pain points, SBLO contacts, or AI briefings.
-              When you factor in the intelligence gap, GovCon Giants delivers more value per dollar spent.
+              Federal Compass costs less per seat, but it does not include agency pain points, SBLO contacts, or AI briefings.
+              Choose Mindy if those are what you need. Choose Federal Compass if price per seat matters most.
             </p>
           </div>
         </div>
@@ -295,7 +289,7 @@ export default function FederalCompassComparisonPage() {
                   <th className="text-left py-4 px-4 text-slate-400 font-medium">Feature</th>
                   <th className="text-center py-4 px-4 bg-green-500/5 rounded-t-lg">
                     <div className="flex items-center justify-center gap-2">
-                      <span className="text-green-400 font-bold">GovCon Giants</span>
+                      <span className="text-green-400 font-bold">Mindy</span>
                     </div>
                   </th>
                   <th className="text-center py-4 px-4">
@@ -351,7 +345,7 @@ export default function FederalCompassComparisonPage() {
               <div className="text-4xl mb-4">👥</div>
               <h3 className="text-xl font-bold text-white mb-2">Solo Users</h3>
               <p className="text-slate-400">
-                At $8-24/user/month, a single user saves money vs our $149 flat rate — if you don&apos;t need the intelligence features we add.
+                At $8-24/user/month, a single user saves money vs our $149 Pro plan — if you don&apos;t need the intelligence features we add.
               </p>
             </div>
             <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
@@ -390,7 +384,7 @@ export default function FederalCompassComparisonPage() {
             Simple, Transparent Pricing
           </h2>
           <p className="text-slate-400 text-center mb-12">
-            No per-user fees. No API surcharges. No surprises.
+            Public prices for one user and for teams of two to five.
           </p>
 
           <div className="grid md:grid-cols-3 gap-6">
@@ -457,14 +451,14 @@ export default function FederalCompassComparisonPage() {
             {/* Team Tier */}
             <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8">
               <div className="text-blue-400 font-semibold mb-2">MI TEAM</div>
-              <div className="text-4xl font-black text-white mb-1">$499<span className="text-lg text-slate-400">/mo</span></div>
-              <div className="text-slate-500 mb-6">Up to 5 users</div>
+              <div className="text-4xl font-black text-white mb-1">$249<span className="text-lg text-slate-400">/mo</span></div>
+              <div className="text-slate-500 mb-6">For 2 users, add up to 5</div>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-center gap-2 text-slate-400">
                   <span className="text-green-500">✓</span> Everything in Core
                 </li>
                 <li className="flex items-center gap-2 text-slate-400">
-                  <span className="text-green-500">✓</span> 5 team member seats
+                  <span className="text-green-500">✓</span> 2 to 5 team member seats
                 </li>
                 <li className="flex items-center gap-2 text-slate-400">
                   <span className="text-green-500">✓</span> Team pipeline sharing
@@ -495,7 +489,7 @@ export default function FederalCompassComparisonPage() {
             <div className="bg-slate-900 rounded-xl p-6">
               <h3 className="text-white font-semibold mb-2">Is Federal Compass really cheaper?</h3>
               <p className="text-slate-400">
-                For solo users, yes — $24/mo vs $149/mo. But for teams of 5+, our flat pricing wins.
+                Per seat, yes. It is $24/mo vs $149/mo for one user, and it stays cheaper for teams.
                 Plus, Federal Compass doesn&apos;t include agency pain points or SBLO contacts at any tier.
               </p>
             </div>
@@ -509,8 +503,8 @@ export default function FederalCompassComparisonPage() {
             <div className="bg-slate-900 rounded-xl p-6">
               <h3 className="text-white font-semibold mb-2">What about the API?</h3>
               <p className="text-slate-400">
-                Federal Compass has a mature API (at extra cost). We&apos;re building ours for Q3 2026.
-                If you need API access today, Federal Compass is the better choice for that specific use case.
+                Federal Compass has a mature API (at extra cost). Mindy offers an API and data feeds on the Enterprise plan.
+                If an API without an Enterprise contract is what you need, Federal Compass is the better choice.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">

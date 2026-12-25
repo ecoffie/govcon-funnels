@@ -95,7 +95,7 @@ const features = [
 
 const comparisons = [
   { name: 'Deltek GovWin', price: '$6,000+/yr', link: '/compare/deltek' },
-  { name: 'GovTribe', price: '$1,350+/yr', link: '/compare/govtribe' },
+  { name: 'GovTribe', price: '$1,900+/yr', link: '/compare/govtribe' },
   { name: 'Federal Compass', price: 'Custom', link: '/compare/federal-compass' },
   { name: 'HigherGov', price: '$500+/yr', link: '/compare/highergov' },
 ];

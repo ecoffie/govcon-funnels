@@ -3,7 +3,7 @@ import { generateSeo, SITE_URL } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
-  title: 'GovCon Giants vs Bloomberg Government [2026 Comparison] — BD Focus, 98% Lower Cost',
+  title: 'Mindy vs Bloomberg Government [2026]: Price and Features Compared',
   description: 'Compare Mindy to Bloomberg Government. Get federal contract intelligence, opportunity alerts, and agency pain points for small businesses. No $10K/year subscription.',
   path: '/compare/bloomberg-government',
   keywords: [
@@ -51,7 +51,7 @@ const comparisonData = [
   },
   {
     feature: 'Contractor Database',
-    giants: { value: '✓', detail: '3,500+ contractors' },
+    giants: { value: '✓', detail: 'Federal contractor profiles' },
     bgov: { value: '✓', detail: 'Extensive' },
   },
   {
@@ -61,7 +61,7 @@ const comparisonData = [
   },
   {
     feature: 'Forecast Intelligence',
-    giants: { value: '✓', detail: '7,700+ forecasts' },
+    giants: { value: '✓', detail: 'Agency forecasts' },
     bgov: { value: '✓', detail: 'Available' },
   },
   {
@@ -122,7 +122,7 @@ export default function BloombergGovernmentComparisonPage() {
       <JsonLd data={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'GovCon Giants vs Bloomberg Government Comparison',
+        name: 'Mindy vs Bloomberg Government Comparison',
         description: 'Feature and pricing comparison between Mindy and Bloomberg Government for federal contract research.',
         url: `${SITE_URL}/compare/bloomberg-government`,
         mainEntity: {
@@ -145,42 +145,42 @@ export default function BloombergGovernmentComparisonPage() {
         mainEntity: [
           {
             '@type': 'Question',
-            name: 'Is GovCon Giants a good alternative to Bloomberg Government for BD?',
+            name: 'Is Mindy a good alternative to Bloomberg Government for BD?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes, if your primary focus is business development and contract pursuit. Bloomberg Government excels at policy and legislative tracking, while GovCon Giants is purpose-built for BD teams who need opportunity alerts, forecasts, agency intelligence, and SBLO contacts at an affordable price.',
+              text: 'Yes, if your primary focus is business development and contract pursuit. Bloomberg Government excels at policy and legislative tracking, while Mindy is purpose-built for BD teams who need opportunity alerts, forecasts, agency intelligence, and SBLO contacts at an affordable price.',
             },
           },
           {
             '@type': 'Question',
-            name: 'What does Bloomberg Government offer that GovCon Giants doesn\'t?',
+            name: 'What does Bloomberg Government offer that Mindy doesn\'t?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Bloomberg Government offers extensive policy tracking, legislative analysis, congressional documents, and regulatory monitoring. If your role requires deep policy intelligence, BGOV is the better choice. If you\'re focused on winning contracts, GovCon Giants provides better value.',
+              text: 'Bloomberg Government offers extensive policy tracking, legislative analysis, congressional documents, and regulatory monitoring. If your role requires deep policy intelligence, BGOV is the better choice. If you\'re focused on winning contracts, Mindy provides better value.',
             },
           },
           {
             '@type': 'Question',
-            name: 'How much cheaper is GovCon Giants than Bloomberg Government?',
+            name: 'How much cheaper is Mindy than Bloomberg Government?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Significantly cheaper. Bloomberg Government costs $7,500-$14,000/year. GovCon Giants Mindy Pro is $149/month ($1,788/year), saving you $5,700-$12,200 annually. Mindy Free is available at $0 forever.',
+              text: 'Significantly cheaper. Bloomberg Government costs $7,500-$14,000/year. Mindy Pro is $149/month ($1,788/year), saving you $5,700-$12,200 annually. Mindy Free is available at $0 forever.',
             },
           },
           {
             '@type': 'Question',
-            name: 'Can I use both Bloomberg Government and GovCon Giants together?',
+            name: 'Can I use both Bloomberg Government and Mindy together?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes, many organizations use Bloomberg Government for policy intelligence and GovCon Giants for BD/capture activities. The tools complement each other, with minimal feature overlap.',
+              text: 'Yes, many organizations use Bloomberg Government for policy intelligence and Mindy for BD/capture activities. The tools complement each other, with minimal feature overlap.',
             },
           },
           {
             '@type': 'Question',
-            name: 'Does GovCon Giants have the same data sources as Bloomberg Government?',
+            name: 'Does Mindy have the same data sources as Bloomberg Government?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'For contract data, yes. We both pull from SAM.gov, USASpending, and agency forecasts. Bloomberg Government adds extensive policy databases and congressional documents. GovCon Giants adds proprietary agency pain points data and SBLO contacts not available in BGOV.',
+              text: 'For contract data, yes. We both pull from SAM.gov, USASpending, and agency forecasts. Bloomberg Government adds extensive policy databases and congressional documents. Mindy adds proprietary agency pain points data and SBLO contacts not available in BGOV.',
             },
           },
         ],
@@ -194,7 +194,7 @@ export default function BloombergGovernmentComparisonPage() {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-black mb-6 leading-tight">
-            <span className="text-white">GovCon Giants vs</span><br />
+            <span className="text-white">Mindy vs</span><br />
             <span className="text-red-500">Bloomberg Government</span>
           </h1>
 
@@ -207,7 +207,7 @@ export default function BloombergGovernmentComparisonPage() {
           {/* Price Comparison Banner */}
           <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto mb-8">
             <div className="bg-green-500/10 border border-green-500/30 rounded-xl p-6">
-              <div className="text-sm text-green-400 font-medium mb-1">GovCon Giants Mindy Pro</div>
+              <div className="text-sm text-green-400 font-medium mb-1">Mindy Pro</div>
               <div className="text-4xl font-black text-white">$149<span className="text-lg text-slate-400">/mo</span></div>
               <div className="text-sm text-slate-400">Month-to-month, cancel anytime</div>
             </div>
@@ -241,7 +241,7 @@ export default function BloombergGovernmentComparisonPage() {
                   <th className="text-left py-4 px-4 text-slate-400 font-medium">Feature</th>
                   <th className="text-center py-4 px-4 bg-green-500/5 rounded-t-lg">
                     <div className="flex items-center justify-center gap-2">
-                      <span className="text-green-400 font-bold">GovCon Giants</span>
+                      <span className="text-green-400 font-bold">Mindy</span>
                     </div>
                   </th>
                   <th className="text-center py-4 px-4">
@@ -279,7 +279,7 @@ export default function BloombergGovernmentComparisonPage() {
       <section className="py-16 px-6">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-white text-center mb-4">
-            Why BD Teams Choose GovCon Giants Over BGOV
+            Why BD Teams Choose Mindy Over BGOV
           </h2>
           <p className="text-slate-400 text-center mb-12 max-w-2xl mx-auto">
             Bloomberg Government is built for policy professionals. We built Mindy for BD and capture teams.
@@ -342,9 +342,9 @@ export default function BloombergGovernmentComparisonPage() {
               'AI-powered daily briefings',
               '200+ agency pain points',
               '800+ SBLO contacts with email/phone',
-              '7,700+ forecast opportunities',
+              'Agency forecasts',
               '5,000+ expiring contracts',
-              '3,500+ contractor database',
+              'Contractor database',
               'Pipeline CRM to track opportunities',
               'Federal Market Assassin research tool',
               'Content Reaper proposal tool',
@@ -432,14 +432,14 @@ export default function BloombergGovernmentComparisonPage() {
             {/* Team Tier */}
             <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8">
               <div className="text-blue-400 font-semibold mb-2">MI TEAM</div>
-              <div className="text-4xl font-black text-white mb-1">$499<span className="text-lg text-slate-400">/mo</span></div>
-              <div className="text-slate-500 mb-6">Up to 5 users</div>
+              <div className="text-4xl font-black text-white mb-1">$249<span className="text-lg text-slate-400">/mo</span></div>
+              <div className="text-slate-500 mb-6">For 2 users, add up to 5</div>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-center gap-2 text-slate-400">
                   <span className="text-green-500">✓</span> Everything in Core
                 </li>
                 <li className="flex items-center gap-2 text-slate-400">
-                  <span className="text-green-500">✓</span> 5 team member seats
+                  <span className="text-green-500">✓</span> 2 to 5 team member seats
                 </li>
                 <li className="flex items-center gap-2 text-slate-400">
                   <span className="text-green-500">✓</span> Team pipeline sharing
@@ -468,33 +468,33 @@ export default function BloombergGovernmentComparisonPage() {
 
           <div className="space-y-6">
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">Is GovCon Giants a good alternative to Bloomberg Government for BD?</h3>
+              <h3 className="text-white font-semibold mb-2">Is Mindy a good alternative to Bloomberg Government for BD?</h3>
               <p className="text-slate-400">
-                Yes, if your primary focus is business development and contract pursuit. Bloomberg Government excels at policy and legislative tracking, while GovCon Giants is purpose-built for BD teams who need opportunity alerts, forecasts, agency intelligence, and SBLO contacts at an affordable price.
+                Yes, if your primary focus is business development and contract pursuit. Bloomberg Government excels at policy and legislative tracking, while Mindy is purpose-built for BD teams who need opportunity alerts, forecasts, agency intelligence, and SBLO contacts at an affordable price.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">What does Bloomberg Government offer that GovCon Giants doesn&apos;t?</h3>
+              <h3 className="text-white font-semibold mb-2">What does Bloomberg Government offer that Mindy doesn&apos;t?</h3>
               <p className="text-slate-400">
-                Bloomberg Government offers extensive policy tracking, legislative analysis, congressional documents, and regulatory monitoring. If your role requires deep policy intelligence, BGOV is the better choice. If you&apos;re focused on winning contracts, GovCon Giants provides better value.
+                Bloomberg Government offers extensive policy tracking, legislative analysis, congressional documents, and regulatory monitoring. If your role requires deep policy intelligence, BGOV is the better choice. If you&apos;re focused on winning contracts, Mindy provides better value.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">How much cheaper is GovCon Giants than Bloomberg Government?</h3>
+              <h3 className="text-white font-semibold mb-2">How much cheaper is Mindy than Bloomberg Government?</h3>
               <p className="text-slate-400">
-                Significantly cheaper. Bloomberg Government costs $7,500-$14,000/year. GovCon Giants Mindy Pro is $149/month ($1,788/year), saving you $5,700-$12,200 annually. Mindy Free is available at $0 forever.
+                Significantly cheaper. Bloomberg Government costs $7,500-$14,000/year. Mindy Pro is $149/month ($1,788/year), saving you $5,700-$12,200 annually. Mindy Free is available at $0 forever.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">Can I use both Bloomberg Government and GovCon Giants together?</h3>
+              <h3 className="text-white font-semibold mb-2">Can I use both Bloomberg Government and Mindy together?</h3>
               <p className="text-slate-400">
-                Yes, many organizations use Bloomberg Government for policy intelligence and GovCon Giants for BD/capture activities. The tools complement each other, with minimal feature overlap.
+                Yes, many organizations use Bloomberg Government for policy intelligence and Mindy for BD/capture activities. The tools complement each other, with minimal feature overlap.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">Does GovCon Giants have the same data sources as Bloomberg Government?</h3>
+              <h3 className="text-white font-semibold mb-2">Does Mindy have the same data sources as Bloomberg Government?</h3>
               <p className="text-slate-400">
-                For contract data, yes. We both pull from SAM.gov, USASpending, and agency forecasts. Bloomberg Government adds extensive policy databases and congressional documents. GovCon Giants adds proprietary agency pain points data and SBLO contacts not available in BGOV.
+                For contract data, yes. We both pull from SAM.gov, USASpending, and agency forecasts. Bloomberg Government adds extensive policy databases and congressional documents. Mindy adds proprietary agency pain points data and SBLO contacts not available in BGOV.
               </p>
             </div>
           </div>
