@@ -102,7 +102,7 @@ What term confused you the most when you started? 👇
 
   governmentContractHelp: `💼 Need Help With Government Contracts?
 
-Breaking into federal contracting is hard. I know because I've helped thousands of businesses do it.
+Breaking into federal contracting is hard.
 
 Here's where most people get stuck:
 
