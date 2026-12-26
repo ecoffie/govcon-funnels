@@ -503,7 +503,7 @@ export default function GovWinMigrationPage() {
             {/* Team Tier */}
             <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8">
               <div className="text-blue-400 font-semibold mb-2">MI TEAM</div>
-              <div className="text-4xl font-black text-white mb-1">$499<span className="text-lg text-slate-400">/mo</span></div>
+              <div className="text-4xl font-black text-white mb-1">$599<span className="text-lg text-slate-400">/mo</span></div>
               <div className="text-slate-500 mb-6">Cancel anytime</div>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-center gap-2 text-slate-400">

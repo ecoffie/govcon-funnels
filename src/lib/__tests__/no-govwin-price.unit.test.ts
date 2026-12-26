@@ -46,7 +46,7 @@ describe('GovWin prices', () => {
 
   it.each(['compare/deltek', 'migration/govwin'])('/%s shows only Mindy prices', (page) => {
     const prices = read(path.join(page, 'page.tsx')).match(/\$\d[\d,]*/g) ?? [];
-    const mindy = ['$0', '$149', '$249', '$499'];
+    const mindy = ['$0', '$149', '$249', '$599'];
     expect(prices.filter((p) => !mindy.includes(p))).toEqual([]);
   });
 });
