@@ -5,7 +5,7 @@ import { generateSeo } from '@/lib/seo';
 
 export const metadata = generateSeo({
   title: 'Government Contracting Intelligence Platform | GovCon Giants',
-  description: 'Compete like a $50M contractor starting at $149/month. The intelligence Deltek charges $25K for — built for small businesses. 7,700+ forecasts, 800+ SBLO contacts, AI-powered briefings.',
+  description: 'Compete like a $50M contractor starting at $149/month. Federal contract intelligence built for small businesses. 7,700+ forecasts, 800+ SBLO contacts, AI-powered briefings.',
   path: '/',
   keywords: [
     'government contracting',
@@ -61,7 +61,7 @@ export default function Home() {
             Starting at $149/month.
           </p>
           <p className="text-lg text-slate-500 mb-8 max-w-xl mx-auto">
-            The intelligence Deltek charges $25K for — built for small businesses.
+            Federal contract intelligence built for small businesses.
           </p>
 
           {/* CTA Buttons */}
@@ -92,7 +92,7 @@ export default function Home() {
         <div className="max-w-4xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
             <div className="p-6">
-              <div className="text-4xl font-black text-red-400 mb-2">$13K-$119K</div>
+              <div className="text-4xl font-black text-red-400 mb-2">Contact Deltek</div>
               <div className="text-slate-400">Deltek GovWin IQ pricing</div>
             </div>
             <div className="p-6 relative">
@@ -103,8 +103,8 @@ export default function Home() {
               <div className="text-slate-400">GovCon Giants (flat rate)</div>
             </div>
             <div className="p-6">
-              <div className="text-4xl font-black text-green-500 mb-2">98%</div>
-              <div className="text-slate-400">Savings vs. enterprise tools</div>
+              <div className="text-4xl font-black text-green-500 mb-2">Monthly</div>
+              <div className="text-slate-400">No annual contract</div>
             </div>
           </div>
         </div>
@@ -191,9 +191,9 @@ export default function Home() {
             {/* Reason 1 */}
             <div className="text-center">
               <div className="text-5xl mb-4">💰</div>
-              <h3 className="text-xl font-bold text-white mb-3">98% Less Cost</h3>
+              <h3 className="text-xl font-bold text-white mb-3">One Monthly Price</h3>
               <p className="text-slate-400">
-                Deltek charges $13K-$119K/year. We charge $149/month. Same intel, fraction of the price.
+                Mindy Pro is $149/month. No annual contract, and the price is on our site.
               </p>
             </div>
 

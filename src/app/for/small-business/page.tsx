@@ -121,7 +121,7 @@ export default function SmallBusinessPage() {
 
           <p className="text-xl text-slate-400 mb-8 max-w-2xl mx-auto">
             The federal government spends <span className="text-green-400 font-semibold">$175+ billion</span> with
-            small businesses every year. You don&apos;t need a $25K/year GovWin subscription to find your share.
+            small businesses every year. You don&apos;t need an enterprise GovWin subscription to find your share.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -242,7 +242,7 @@ export default function SmallBusinessPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-400 mt-1">→</span>
-                  <span>$149/mo instead of $25K/year</span>
+                  <span>$149/mo, month to month</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-400 mt-1">→</span>
@@ -280,14 +280,14 @@ export default function SmallBusinessPage() {
             Enterprise Intelligence. Small Business Pricing.
           </h2>
           <p className="text-slate-400 text-center mb-12 max-w-2xl mx-auto">
-            Why pay enterprise prices when you can get the intelligence you need at a fraction of the cost?
+            Mindy Pro is one monthly price, and you can start free.
           </p>
 
           <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-slate-900 border border-red-500/30 rounded-xl p-6 text-center">
               <div className="text-slate-400 text-sm mb-2">Deltek GovWin</div>
-              <div className="text-3xl font-black text-white mb-1">$12,000+</div>
-              <div className="text-slate-500 text-sm">per year</div>
+              <div className="text-3xl font-black text-white mb-1">Contact Deltek</div>
+              <div className="text-slate-500 text-sm">annual contract</div>
             </div>
             <div className="bg-slate-900 border border-amber-500/30 rounded-xl p-6 text-center">
               <div className="text-slate-400 text-sm mb-2">GovTribe</div>

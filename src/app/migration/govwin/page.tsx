@@ -4,7 +4,7 @@ import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
   title: 'Switch from GovWin to Mindy [2026 Migration Guide]',
-  description: 'Complete migration guide for switching from Deltek GovWin to Mindy. Step-by-step instructions, ROI calculator, and honest comparison. Save $23K+/year.',
+  description: 'Complete migration guide for switching from Deltek GovWin to Mindy. Step-by-step instructions and an honest comparison of what changes.',
   path: '/migration/govwin',
   keywords: [
     'switch from govwin',
@@ -138,14 +138,9 @@ const comparisonData = [
     mi: { value: '✗', detail: 'Self-service tools' },
   },
   {
-    feature: 'Price (Annual)',
-    govwin: { value: '$6,000+', detail: '12-month contract' },
-    mi: { value: '$1,788', detail: 'Month-to-month' },
-  },
-  {
-    feature: 'Additional Users',
-    govwin: { value: '$2,000+', detail: 'Per user/year' },
-    mi: { value: '$0', detail: 'Unlimited in Team plan' },
+    feature: 'Price',
+    govwin: { value: 'Contact Deltek', detail: '12-month contract' },
+    mi: { value: '$149/mo', detail: 'Month-to-month' },
   },
 ];
 
@@ -204,7 +199,7 @@ export default function GovWinMigrationPage() {
 
           <p className="text-xl text-slate-400 mb-8 max-w-2xl mx-auto">
             Complete step-by-step instructions for migrating from Deltek GovWin to Mindy.
-            Keep your pipeline, save money, gain better tools.
+            Keep your pipeline and go month to month.
           </p>
 
           {/* Quick Stats */}
@@ -214,8 +209,8 @@ export default function GovWinMigrationPage() {
               <div className="text-sm text-slate-400">Migration Time</div>
             </div>
             <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
-              <div className="text-3xl font-black text-green-400 mb-1">$23K+</div>
-              <div className="text-sm text-slate-400">5-Year Savings</div>
+              <div className="text-3xl font-black text-green-400 mb-1">Monthly</div>
+              <div className="text-sm text-slate-400">No Annual Contract</div>
             </div>
             <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
               <div className="text-3xl font-black text-green-400 mb-1">0</div>
@@ -286,85 +281,6 @@ export default function GovWinMigrationPage() {
         </div>
       </section>
 
-      {/* ROI Calculator */}
-      <section className="py-16 px-6">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-white text-center mb-4">
-            ROI Calculator: Save $23K+ by Switching
-          </h2>
-          <p className="text-slate-400 text-center mb-12">
-            See how much money you&apos;ll save over 5 years by switching from GovWin to Mindy.
-          </p>
-
-          <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8">
-            {/* Year 1 */}
-            <div className="grid md:grid-cols-2 gap-8 mb-8">
-              <div>
-                <div className="text-red-400 font-semibold mb-4">GovWin Cost (Year 1)</div>
-                <div className="space-y-2 text-slate-300">
-                  <div className="flex justify-between">
-                    <span>Base subscription</span>
-                    <span className="font-mono">$6,000</span>
-                  </div>
-                  <div className="flex justify-between">
-                    <span>Additional user (2)</span>
-                    <span className="font-mono">$4,000</span>
-                  </div>
-                  <div className="flex justify-between border-t border-slate-700 pt-2 font-bold text-white">
-                    <span>Year 1 Total</span>
-                    <span className="font-mono">$10,000</span>
-                  </div>
-                </div>
-              </div>
-
-              <div>
-                <div className="text-green-400 font-semibold mb-4">Mindy Teams Cost (Year 1)</div>
-                <div className="space-y-2 text-slate-300">
-                  <div className="flex justify-between">
-                    <span>Mindy Teams (5 users)</span>
-                    <span className="font-mono">$5,988</span>
-                  </div>
-                  <div className="flex justify-between">
-                    <span>Setup fee</span>
-                    <span className="font-mono">$0</span>
-                  </div>
-                  <div className="flex justify-between border-t border-slate-700 pt-2 font-bold text-white">
-                    <span>Year 1 Total</span>
-                    <span className="font-mono">$5,988</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Savings Breakdown */}
-            <div className="bg-green-500/10 border border-green-500/30 rounded-xl p-6 mb-6">
-              <div className="text-center">
-                <div className="text-sm text-green-400 font-semibold mb-2">Year 1 Savings</div>
-                <div className="text-4xl font-black text-white mb-1">$4,012</div>
-                <div className="text-sm text-slate-400">Enough to hire a part-time proposal writer</div>
-              </div>
-            </div>
-
-            {/* 5-Year Projection */}
-            <div className="grid grid-cols-5 gap-2 text-center mb-4">
-              {[1, 2, 3, 4, 5].map((year) => (
-                <div key={year} className="bg-slate-800 rounded-lg p-3">
-                  <div className="text-xs text-slate-500 mb-1">Year {year}</div>
-                  <div className="text-sm font-bold text-green-400">
-                    ${(4012 * year).toLocaleString()}
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            <div className="text-center">
-              <div className="text-5xl font-black text-green-400 mb-2">$23,412</div>
-              <div className="text-slate-400">Total 5-Year Savings (GovWin vs Mindy Teams)</div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* What You'll Miss vs What You'll Gain */}
       <section className="py-16 px-6 bg-slate-900/50">
         <div className="max-w-5xl mx-auto">
@@ -414,18 +330,9 @@ export default function GovWinMigrationPage() {
                 <li className="flex items-start gap-3">
                   <span className="text-green-400 mt-1">✓</span>
                   <div>
-                    <div className="text-white font-semibold mb-1">$4,000+ Annual Savings</div>
+                    <div className="text-white font-semibold mb-1">Team Seats</div>
                     <div className="text-slate-400 text-sm">
-                      Money you can reinvest in proposals, hiring, or certifications. GovWin is designed for enterprises with big budgets.
-                    </div>
-                  </div>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-green-400 mt-1">✓</span>
-                  <div>
-                    <div className="text-white font-semibold mb-1">Unlimited Users (Team Plan)</div>
-                    <div className="text-slate-400 text-sm">
-                      GovWin charges $2,000+ per additional user. Mindy Teams includes 5 users at $499/mo total.
+                      Mindy Team starts with 2 users and goes up to 5, sharing one pipeline.
                     </div>
                   </div>
                 </li>
@@ -570,7 +477,7 @@ export default function GovWinMigrationPage() {
               </div>
               <div className="text-green-400 font-semibold mb-2">MI CORE</div>
               <div className="text-4xl font-black text-white mb-1">$149<span className="text-lg text-slate-400">/mo</span></div>
-              <div className="text-slate-500 mb-6">vs $500+/mo GovWin</div>
+              <div className="text-slate-500 mb-6">Cancel anytime</div>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-center gap-2 text-slate-300">
                   <span className="text-green-500">✓</span> Unlimited alerts
@@ -597,7 +504,7 @@ export default function GovWinMigrationPage() {
             <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8">
               <div className="text-blue-400 font-semibold mb-2">MI TEAM</div>
               <div className="text-4xl font-black text-white mb-1">$499<span className="text-lg text-slate-400">/mo</span></div>
-              <div className="text-slate-500 mb-6">vs $10K+/yr GovWin</div>
+              <div className="text-slate-500 mb-6">Cancel anytime</div>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-center gap-2 text-slate-400">
                   <span className="text-green-500">✓</span> Everything in Core
