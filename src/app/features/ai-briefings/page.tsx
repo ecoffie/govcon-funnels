@@ -84,7 +84,7 @@ const comparisonData = [
   { feature: 'Competitor tracking', samGov: false, govWin: true, gcg: true },
   { feature: 'Weekly digest', samGov: false, govWin: true, gcg: true },
   { feature: 'Agency intelligence', samGov: false, govWin: true, gcg: true },
-  { feature: 'Price', samGov: 'Free', govWin: '$13K+/yr', gcg: '$149/mo' },
+  { feature: 'Price', samGov: 'Free', govWin: 'Contact Deltek', gcg: '$149/mo' },
 ];
 
 const faqs = [
@@ -374,7 +374,7 @@ export default function AIBriefingsPage() {
       <section className="py-16 px-6 bg-slate-900/50">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-white text-center mb-4">
-            Better Alerts, Lower Cost
+            How the Alerts Compare
           </h2>
           <p className="text-slate-400 text-center mb-8 max-w-2xl mx-auto">
             Enterprise-quality intelligence without the enterprise price tag.

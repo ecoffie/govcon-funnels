@@ -3,12 +3,11 @@ import { generateSeo, SITE_URL } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
-  title: 'Pricing — Federal Contract Intelligence | 90% Less Than GovWin',
-  description: 'Federal contracting intelligence at $149/month — not $25,000/year. Compare our pricing to GovWin, GovTribe, and other enterprise tools. Start free, no credit card required.',
+  title: 'Pricing — Federal Contract Intelligence',
+  description: 'Federal contracting intelligence at $149/month. Compare our pricing to GovTribe and other tools. Start free, no credit card required.',
   path: '/pricing',
   keywords: [
     'government contracting software pricing',
-    'govwin pricing',
     'govwin alternative',
     'govtribe pricing',
     'federal contract intelligence pricing',
@@ -91,7 +90,7 @@ const tiers = [
 ];
 
 const competitors = [
-  { name: 'GovWin IQ', price: '$12,000 - $119,000/yr', savings: '93-99%' },
+  { name: 'GovWin IQ', price: 'Contact Deltek', savings: null },
   { name: 'GovTribe', price: '$1,350 - $5,500/yr', savings: '0-67%' },
   { name: 'Federal Compass', price: 'Up to $15,000/user/yr', savings: '88%+' },
   { name: 'EZGovOpps', price: '$2,700 - $6,000/yr', savings: '34-70%' },
@@ -101,7 +100,7 @@ const competitors = [
 const faqs = [
   {
     question: 'How does GovCon Giants compare to GovWin?',
-    answer: 'GovWin is an enterprise tool designed for large contractors with dedicated BD teams and $12K-$119K/year budgets. We built GovCon Giants for small businesses who need 80% of the capability at 2% of the cost. You get opportunity intelligence, agency analysis, and pipeline tracking — without the enterprise price tag.',
+    answer: 'GovWin is an enterprise tool designed for large contractors with dedicated BD teams. We built GovCon Giants for small businesses. You get opportunity intelligence, agency analysis, and pipeline tracking — without the enterprise price tag.',
   },
   {
     question: 'Is there a free trial?',
@@ -159,7 +158,7 @@ export default function PricingPage() {
       <section className="py-20 px-6">
         <div className="max-w-5xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-green-500/10 border border-green-500/30 rounded-full mb-6">
-            <span className="text-green-400 font-semibold">90% LESS THAN ENTERPRISE TOOLS</span>
+            <span className="text-green-400 font-semibold">ONE MONTHLY PRICE</span>
           </div>
 
           <h1 className="text-4xl md:text-6xl font-black mb-6 leading-tight">
@@ -170,7 +169,7 @@ export default function PricingPage() {
           </h1>
 
           <p className="text-xl text-slate-400 mb-8 max-w-3xl mx-auto">
-            Why pay $25,000/year for GovWin when you can get the intelligence you need for $149/month?
+            Get the intelligence you need for $149/month.
             Built for small business contractors who want to compete — not go broke trying.
           </p>
 
@@ -306,7 +305,7 @@ export default function PricingPage() {
                 <div className="p-4 text-slate-300">{comp.name}</div>
                 <div className="p-4 text-center text-slate-400">{comp.price}</div>
                 <div className="p-4 text-center">
-                  <span className="text-green-400 font-semibold">{comp.savings} less</span>
+                  <span className="text-green-400 font-semibold">{comp.savings ? `${comp.savings} less` : '—'}</span>
                 </div>
               </div>
             ))}

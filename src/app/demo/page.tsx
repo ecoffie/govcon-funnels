@@ -66,7 +66,7 @@ const faqs = [
   },
   {
     question: 'How is this different from Deltek GovWin or GovTribe?',
-    answer: 'We focus on small businesses with an affordable price ($149-499/yr vs $6,000+), AI-curated briefings, and direct SBLO contacts for teaming. No complex enterprise features you don\'t need.',
+    answer: 'We focus on small businesses. Mindy Pro is $149/mo, month to month, with AI-curated briefings and direct SBLO contacts for teaming. No complex enterprise features you don\'t need.',
   },
   {
     question: 'What kind of support do you offer?',

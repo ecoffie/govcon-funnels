@@ -94,7 +94,7 @@ const features = [
 ];
 
 const comparisons = [
-  { name: 'Deltek GovWin', price: '$6,000+/yr', link: '/compare/deltek' },
+  { name: 'Deltek GovWin', price: 'Contact Deltek', link: '/compare/deltek' },
   { name: 'GovTribe', price: '$1,900+/yr', link: '/compare/govtribe' },
   { name: 'Federal Compass', price: 'Custom', link: '/compare/federal-compass' },
   { name: 'HigherGov', price: '$500+/yr', link: '/compare/highergov' },
@@ -256,7 +256,7 @@ export default function FeaturesPage() {
       <section className="py-16 px-6 bg-slate-900/50">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-white text-center mb-4">
-            90% Less Than Enterprise Tools
+            How Mindy Pricing Compares
           </h2>
           <p className="text-slate-400 text-center mb-12">
             Get the intelligence you need without the enterprise price tag

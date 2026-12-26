@@ -38,7 +38,7 @@ const painPoints = [
   {
     icon: '💸',
     title: 'Tool Budget Constraints',
-    description: 'GovWin costs $500+/month per user. You can\'t afford enterprise tools for every client. So they\'re stuck with SAM.gov.',
+    description: 'You can\'t afford enterprise tools for every client. So they\'re stuck with SAM.gov.',
   },
 ];
 
@@ -76,7 +76,7 @@ const comparison = [
   { feature: 'Grant reporting export', mi: true, govwin: false, govtribe: false },
   { feature: 'Critical Tech Area filters', mi: true, govwin: true, govtribe: false },
   { feature: 'White-label option', mi: true, govwin: false, govtribe: false },
-  { feature: 'Price per user', mi: 'Free/$149', govwin: '$200+', govtribe: '$99+' },
+  { feature: 'Price per user', mi: 'Free/$149', govwin: 'Contact Deltek', govtribe: '$99+' },
 ];
 
 export default function ApexAcceleratorsPage() {
