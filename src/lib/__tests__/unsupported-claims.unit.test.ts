@@ -19,6 +19,11 @@ describe('unsupported claims stay off the site', () => {
     expect(matching(/join thousands of small businesses/i)).toEqual([]);
   });
 
+  it('no page says thousands of contractors learned to win', () => {
+    // A member count supports a community line, not a claim about results.
+    expect(matching(/thousands of contractors who have learned to win/i)).toEqual([]);
+  });
+
   it('no page gives the old GovTribe prices', () => {
     expect(matching(/\$1,350|\$112\b|\$333\/|\$99\+/, /govtribe/i)).toEqual([]);
   });

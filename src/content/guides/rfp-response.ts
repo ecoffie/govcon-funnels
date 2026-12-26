@@ -332,7 +332,7 @@ export const guide: GuideData = {
   ],
   cta: {
     heading: 'Ready to Win Government RFPs?',
-    description: 'Our training programs teach you how to find opportunities, analyze RFPs, build compliance matrices, and write proposals that score highly. Join thousands of contractors who have learned to win.',
+    description: 'Our training programs teach you how to find opportunities, analyze RFPs, build compliance matrices, and write proposals that score highly.',
     buttonText: 'Start Free Training',
     buttonHref: '/free-course',
   },
