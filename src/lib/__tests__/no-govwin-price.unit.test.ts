@@ -34,6 +34,16 @@ describe('GovWin prices', () => {
     expect(src).not.toMatch(/\d+% (less|savings|of the cost)|fraction of the (cost|price)/i);
   });
 
+  it('table rows that split the name and the price are covered too', () => {
+    // /partners kept "$200+" because the GovWin label sat in the header, on another line.
+    for (const f of files.filter((x) => /Price per user/.test(read(x)))) {
+      const src = read(f);
+      const row = src.slice(src.indexOf('Price per user')).split(/<\/tr>|\n\];/)[0];
+      const others = (row.match(/\$\d[\d,]*/g) ?? []).filter((p) => p !== '$149');
+      expect([f, others.filter((p) => p !== '$1,900')]).toEqual([f, []]);
+    }
+  });
+
   it.each(['compare/deltek', 'migration/govwin'])('/%s shows only Mindy prices', (page) => {
     const prices = read(path.join(page, 'page.tsx')).match(/\$\d[\d,]*/g) ?? [];
     const mindy = ['$0', '$149', '$249', '$499'];

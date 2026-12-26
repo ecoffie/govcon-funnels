@@ -578,7 +578,7 @@ export const guide: GuideData = {
   cta: {
     heading: 'Ready to Start Winning Government Contracts?',
     description:
-      'Our free GovCon course walks you through every step — from SAM.gov registration to submitting your first proposal. Join thousands of small businesses already building their government contracting pipeline.',
+      'Our free GovCon course walks you through every step — from SAM.gov registration to submitting your first proposal.',
     buttonText: 'Start the Free Course',
     buttonHref: '/free-course',
   },

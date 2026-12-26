@@ -231,8 +231,7 @@ export default function GovernmentContractHelpPage() {
             Ready to Get Started?
           </h2>
           <p className="text-slate-400 mb-6 max-w-xl mx-auto">
-            Join thousands of small businesses already learning how to win
-            government contracts. Start with our free course — no credit card
+            Learn how to win government contracts. Start with our free course — no credit card
             required.
           </p>
           <Link

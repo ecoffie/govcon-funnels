@@ -482,7 +482,7 @@ export default function FedScoutComparisonPage() {
             Ready for Intelligence That Goes Beyond Opportunity Alerts?
           </h2>
           <p className="text-xl text-slate-400 mb-8">
-            Join thousands of small businesses who upgraded from basic tracking to comprehensive contract intelligence.
+            Start with Mindy Free and see the opportunities that match your business.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

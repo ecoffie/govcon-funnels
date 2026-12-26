@@ -91,10 +91,10 @@ const tiers = [
 
 const competitors = [
   { name: 'GovWin IQ', price: 'Contact Deltek', savings: null },
-  { name: 'GovTribe', price: '$1,350 - $5,500/yr', savings: '0-67%' },
+  { name: 'GovTribe', price: '$1,900 - $2,100/yr', savings: null },
   { name: 'Federal Compass', price: 'Up to $15,000/user/yr', savings: '88%+' },
   { name: 'EZGovOpps', price: '$2,700 - $6,000/yr', savings: '34-70%' },
-  { name: 'Bloomberg Government', price: '$7,500 - $14,000/yr', savings: '76-87%' },
+  { name: 'Bloomberg Government', price: 'Contact Bloomberg', savings: null },
 ];
 
 const faqs = [
@@ -398,7 +398,7 @@ export default function PricingPage() {
             Ready to Start Winning Federal Contracts?
           </h2>
           <p className="text-xl text-slate-400 mb-8">
-            Join thousands of small businesses using GovCon Giants to find and win government work.
+            Find opportunities, research agencies and track your pipeline in one place.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

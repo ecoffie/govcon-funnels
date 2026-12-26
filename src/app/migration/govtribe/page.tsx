@@ -89,7 +89,7 @@ const migrationSteps = [
     step: 6,
     title: 'Cancel GovTribe When Confident',
     duration: '5 minutes',
-    description: 'Once you verify MI is working, cancel GovTribe to stop paying $112-$333/mo.',
+    description: 'Once you verify MI is working, cancel GovTribe so you are not paying for two tools.',
     instructions: [
       'Log into GovTribe and go to Account Settings',
       'Click "Cancel Subscription" (may need to email support for annual plans)',
@@ -120,7 +120,7 @@ const featureComparison = [
       'SBLO contact database (800+ with emails)',
       'Go/no-go recommendations (AI-driven)',
       'Month-to-month billing (vs. annual lock-in)',
-      'Free tier forever (vs. 14-day trial)',
+      'Free tier forever (vs. 7-day trial)',
     ],
   },
   {
@@ -128,7 +128,6 @@ const featureComparison = [
     features: [
       'Salesforce integration (coming Q3 2026)',
       'Longer track record (GovTribe est. 2011)',
-      'Lower entry price if annual ($112/mo vs. $149/mo)',
     ],
   },
 ];
@@ -152,12 +151,12 @@ const whyUsersSwitchReasons = [
   {
     icon: '💰',
     title: 'Better Value',
-    description: '$149/mo month-to-month vs. $333/mo ($4,000/yr) for GovTribe Growth. All features included, no annual lock-in.',
+    description: '$149/mo, month to month. GovTribe lists $1,900 a year for one seat, billed annually.',
   },
   {
     icon: '🆓',
     title: 'Forever Free Tier',
-    description: 'Mindy Free lets you test indefinitely. GovTribe gives you 14 days then requires payment.',
+    description: 'Mindy Free lets you test indefinitely. GovTribe gives you 7 days then requires payment.',
   },
   {
     icon: '📊',
@@ -181,7 +180,7 @@ const faqs = [
   },
   {
     question: 'Can I keep using GovTribe for some searches and MI for others?',
-    answer: 'Yes, but you\'d be paying for two tools. Most users migrate fully to save $112-$333/mo. Start with Mindy Free to test, then decide. The 2-week parallel testing period helps you verify before committing.',
+    answer: 'Yes, but you\'d be paying for two tools. Start with Mindy Free to test, then decide. The 2-week parallel testing period helps you verify before committing.',
   },
   {
     question: 'Does MI have the same filtering options as GovTribe?',
@@ -267,13 +266,13 @@ export default function GovTribeMigrationPage() {
       <section className="py-12 px-6 bg-slate-900/50">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-2xl font-bold text-white text-center mb-8">
-            Price Comparison: What You&apos;ll Save
+            Price Comparison
           </h2>
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
-              <div className="text-sm text-red-400 font-medium mb-1">GovTribe Starter</div>
-              <div className="text-4xl font-black text-white">$112<span className="text-lg text-slate-400">/mo</span></div>
-              <div className="text-sm text-slate-400 mb-4">$1,350/yr • Annual billing required</div>
+              <div className="text-sm text-red-400 font-medium mb-1">GovTribe, one seat</div>
+              <div className="text-4xl font-black text-white">$1,900<span className="text-lg text-slate-400">/yr</span></div>
+              <div className="text-sm text-slate-400 mb-4">Billed annually</div>
               <ul className="space-y-2 text-sm text-slate-400">
                 <li className="flex items-center gap-2">
                   <span className="text-green-500">✓</span> Basic opportunity alerts
@@ -317,7 +316,7 @@ export default function GovTribeMigrationPage() {
           </div>
           <div className="text-center mt-6">
             <p className="text-slate-400">
-              <span className="text-green-400 font-semibold">$37/mo more</span> for AI briefings, agency intelligence, and SBLO contacts.{' '}
+              Mindy Pro adds AI briefings, agency intelligence, and SBLO contacts.{' '}
               <span className="text-green-400 font-semibold">No annual lock-in.</span>
             </p>
           </div>

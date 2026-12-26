@@ -291,7 +291,7 @@ export default function SmallBusinessPage() {
             </div>
             <div className="bg-slate-900 border border-amber-500/30 rounded-xl p-6 text-center">
               <div className="text-slate-400 text-sm mb-2">GovTribe</div>
-              <div className="text-3xl font-black text-white mb-1">$1,350+</div>
+              <div className="text-3xl font-black text-white mb-1">$1,900</div>
               <div className="text-slate-500 text-sm">per year</div>
             </div>
             <div className="bg-slate-900 border-2 border-green-500 rounded-xl p-6 text-center">
@@ -337,7 +337,7 @@ export default function SmallBusinessPage() {
             Ready to Win Federal Contracts?
           </h2>
           <p className="text-xl text-slate-400 mb-8">
-            Join thousands of small businesses using GovCon Giants to find and win government work.
+            Find opportunities, research agencies and track your pipeline in one place.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
