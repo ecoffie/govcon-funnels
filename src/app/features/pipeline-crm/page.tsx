@@ -99,7 +99,7 @@ const comparisonData = [
   { feature: 'Agency intelligence', salesforce: false, pipedrive: false, gcg: true },
   { feature: 'Contractor database', salesforce: false, pipedrive: false, gcg: true },
   { feature: 'Set-aside tracking', salesforce: false, pipedrive: false, gcg: true },
-  { feature: 'Price per month', salesforce: '$300+', pipedrive: '$99+', gcg: '$149 (1 user)' },
+  { feature: 'Price per month', salesforce: 'From $25 per user', pipedrive: 'See Pipedrive', gcg: '$149 (1 user)' },
 ];
 
 const faqs = [
