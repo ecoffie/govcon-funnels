@@ -117,7 +117,7 @@ export default function FedSpendComparisonPage() {
           offers: {
             '@type': 'AggregateOffer',
             lowPrice: '0',
-            highPrice: '499',
+            highPrice: '599',
             priceCurrency: 'USD',
             offerCount: 3,
           },

@@ -71,7 +71,7 @@ export const guide: GuideData = {
     {
       heading: 'Common SAM.gov Registration Mistakes and How to Avoid Them',
       content: `
-        <p>After helping thousands of businesses through the SAM.gov registration process, these are the most frequent errors that cause delays or rejections:</p>
+        <p>These common errors cause delays or rejections:</p>
         <ul>
           <li><strong>Business name mismatch:</strong> Your legal business name in SAM.gov must <strong>exactly match</strong> your IRS records (your EIN assignment letter or IRS Letter 147C). Even small differences — like "LLC" vs "L.L.C." or "&" vs "and" — will cause validation failures. If you are unsure of your exact legal name, call the IRS Business line at 1-800-829-4933.</li>
           <li><strong>Wrong address format:</strong> Use the same address format as your IRS records. Do not abbreviate "Street" to "St" unless that is exactly how it appears in your tax records. P.O. Boxes are not accepted as physical addresses.</li>

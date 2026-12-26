@@ -4,7 +4,7 @@ import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
   title: 'Federal Contracting CRM — Pipeline & Capture Management Software',
-  description: 'Track government contracts from discovery to award. Capture management, team collaboration, win probability scoring. Built for small business contractors. $149/month.',
+  description: 'Track government contracts from discovery to award. Capture management, team collaboration, win probability scoring. Built for small business contractors. $149/month for 1 user.',
   path: '/features/pipeline-crm',
   keywords: [
     'federal contracting CRM',
@@ -92,14 +92,14 @@ const features = [
 const comparisonData = [
   { feature: 'Basic pipeline tracking', salesforce: true, pipedrive: true, gcg: true },
   { feature: 'Custom stages', salesforce: true, pipedrive: true, gcg: true },
-  { feature: 'Team collaboration', salesforce: true, pipedrive: true, gcg: true },
+  { feature: 'Team collaboration', salesforce: true, pipedrive: true, gcg: 'Team plan' },
   { feature: 'Government contract data', salesforce: false, pipedrive: false, gcg: true },
   { feature: 'SAM.gov integration', salesforce: false, pipedrive: false, gcg: true },
   { feature: 'Win probability (GovCon-trained)', salesforce: false, pipedrive: false, gcg: true },
   { feature: 'Agency intelligence', salesforce: false, pipedrive: false, gcg: true },
   { feature: 'Contractor database', salesforce: false, pipedrive: false, gcg: true },
   { feature: 'Set-aside tracking', salesforce: false, pipedrive: false, gcg: true },
-  { feature: 'Price per month', salesforce: '$300+', pipedrive: '$99+', gcg: '$149' },
+  { feature: 'Price per month', salesforce: '$300+', pipedrive: '$99+', gcg: '$149 (1 user)' },
 ];
 
 const faqs = [
@@ -117,7 +117,7 @@ const faqs = [
   },
   {
     question: 'How many users can I add?',
-    answer: 'Mindy Pro ($149/mo) includes 3 users. Mindy Teams ($499/mo) includes unlimited users. No per-seat pricing like enterprise CRMs.',
+    answer: 'Mindy Pro is $149/mo for 1 user. Mindy Team starts at $249/mo for 2 users and goes up to 5 users at $599/mo.',
   },
   {
     question: 'Can I track teaming partners?',

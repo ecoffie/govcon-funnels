@@ -24,6 +24,18 @@ describe('unsupported claims stay off the site', () => {
     expect(matching(/thousands of contractors who have learned to win/i)).toEqual([]);
   });
 
+  it('no page says we helped thousands of businesses or contractors', () => {
+    expect(matching(/(helped|helping|working with) thousands of/i)).toEqual([]);
+  });
+
+  it('no page gives the old Mindy Team price or plan limits', () => {
+    // Team is $249 for 2 users up to $599 for 5. Pro is 1 user (Eric, 2026-12-26).
+    // /pricing and /mi-free redirect, so nobody sees them.
+    const redirected = [path.join('app', 'pricing', 'page.tsx'), path.join('app', 'mi-free', 'page.tsx')];
+    const old = matching(/\$499\b|highPrice: '499'|includes 3 users|includes unlimited users/);
+    expect(old.filter((f) => !redirected.includes(f))).toEqual([]);
+  });
+
   it('no page gives the old GovTribe prices', () => {
     expect(matching(/\$1,350|\$112\b|\$333\/|\$99\+/, /govtribe/i)).toEqual([]);
   });

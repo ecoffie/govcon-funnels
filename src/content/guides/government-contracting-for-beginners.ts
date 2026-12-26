@@ -417,7 +417,7 @@ export const guide: GuideData = {
     {
       heading: 'Common Mistakes to Avoid',
       content: `
-        <p>After working with thousands of aspiring government contractors, these are the mistakes we see most often:</p>
+        <p>Watch for these common mistakes:</p>
 
         <ul>
           <li><strong>Waiting for the "perfect" opportunity:</strong> Many new contractors spend months studying without ever submitting a bid. The best way to learn is by doing. Respond to smaller opportunities to gain experience with the proposal process, even if you don't win at first.</li>
@@ -491,7 +491,7 @@ export const guide: GuideData = {
         </ul>
 
         <h3>Our Free Training</h3>
-        <p>We've helped thousands of small businesses enter government contracting. Here's where to start:</p>
+        <p>Here's where to start:</p>
         <ul>
           <li><a href="/free-course">Free GovCon Course</a> — Video training on getting started</li>
           <li><a href="/videos">Free Video Library</a> — 16 in-depth tutorials on every topic</li>

@@ -89,7 +89,7 @@ export default function DemoPage() {
         offers: {
           '@type': 'AggregateOffer',
           lowPrice: '0',
-          highPrice: '499',
+          highPrice: '599',
           priceCurrency: 'USD',
           offerCount: 3,
         },

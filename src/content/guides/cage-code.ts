@@ -153,7 +153,7 @@ export const guide: GuideData = {
     {
       heading: 'Common CAGE Code Issues and How to Fix Them',
       content: `
-        <p>After helping thousands of businesses through the registration process, these are the most common CAGE code problems and their solutions:</p>
+        <p>These are common CAGE code problems and their solutions:</p>
         <p><strong>1. "I never received my CAGE code after registering on SAM.gov"</strong></p>
         <p>The most common cause is that your SAM registration is still being processed or was returned for corrections. Log into SAM.gov and check your entity status. If your registration shows as "Active," your CAGE code should be visible in your entity details. If it is still "Submitted" or "Work in Progress," the DLA has not yet processed your assignment. Allow the full processing window (up to 3-5 weeks) before contacting support.</p>
         <p><strong>2. "My CAGE code shows as inactive"</strong></p>

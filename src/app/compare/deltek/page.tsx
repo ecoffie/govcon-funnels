@@ -105,7 +105,7 @@ export default function DeltekComparisonPage() {
           offers: {
             '@type': 'AggregateOffer',
             lowPrice: '0',
-            highPrice: '499',
+            highPrice: '599',
             priceCurrency: 'USD',
             offerCount: 3,
           },
