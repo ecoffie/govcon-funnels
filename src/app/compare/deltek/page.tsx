@@ -430,7 +430,7 @@ export default function DeltekComparisonPage() {
             Ready to Stop Overpaying for Contract Intelligence?
           </h2>
           <p className="text-xl text-slate-400 mb-8">
-            Join thousands of small businesses who switched from expensive enterprise tools.
+            Start with Mindy Free and see the opportunities that match your business.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

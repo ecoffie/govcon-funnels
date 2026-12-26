@@ -171,8 +171,8 @@ const tools: Tool[] = [
     rank: 7,
     name: 'Bloomberg Government',
     bestFor: 'Policy and legislative tracking',
-    pricing: '$7,500 - $14,000/yr',
-    pricingNote: 'Per user pricing',
+    pricing: 'Contact Bloomberg',
+    pricingNote: 'Annual subscription',
     score: 7.3,
     pros: [
       'Excellent policy intelligence',

@@ -493,7 +493,7 @@ export default function FedSpendComparisonPage() {
             Ready for AI + Comprehensive Intelligence Data?
           </h2>
           <p className="text-xl text-slate-400 mb-8">
-            Join thousands of small businesses who chose the most comprehensive federal contract intelligence platform.
+            Start with Mindy Free and see the opportunities that match your business.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

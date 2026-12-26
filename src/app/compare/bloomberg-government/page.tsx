@@ -3,8 +3,8 @@ import { generateSeo, SITE_URL } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
-  title: 'Mindy vs Bloomberg Government [2026]: Price and Features Compared',
-  description: 'Compare Mindy to Bloomberg Government. Get federal contract intelligence, opportunity alerts, and agency pain points for small businesses. No $10K/year subscription.',
+  title: 'Mindy vs Bloomberg Government [2026]: Features Compared',
+  description: 'Compare Mindy to Bloomberg Government. Get federal contract intelligence, opportunity alerts, and agency pain points for small businesses. Month to month.',
   path: '/compare/bloomberg-government',
   keywords: [
     'bloomberg government alternative',
@@ -90,9 +90,9 @@ const comparisonData = [
     bgov: { value: '✗', detail: 'No free option' },
   },
   {
-    feature: 'Monthly Pricing',
+    feature: 'Pricing',
     giants: { value: '$149/mo', detail: 'Mindy Pro' },
-    bgov: { value: '$625-$1,167/mo', detail: 'Annual subscription' },
+    bgov: { value: 'Contact Bloomberg', detail: 'Annual subscription' },
   },
   {
     feature: 'Contract Length',
@@ -108,7 +108,7 @@ export default function BloombergGovernmentComparisonPage() {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
         name: 'Mindy vs Bloomberg Government Comparison',
-        description: 'Feature and pricing comparison between Mindy and Bloomberg Government for federal contract research.',
+        description: 'Feature comparison between Mindy and Bloomberg Government for federal contract research.',
         url: `${SITE_URL}/compare/bloomberg-government`,
         mainEntity: {
           '@type': 'Product',
@@ -146,10 +146,10 @@ export default function BloombergGovernmentComparisonPage() {
           },
           {
             '@type': 'Question',
-            name: 'How much cheaper is Mindy than Bloomberg Government?',
+            name: 'How much does Mindy cost?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Significantly cheaper. Bloomberg Government costs $7,500-$14,000/year. Mindy Pro is $149/month ($1,788/year), saving you $5,700-$12,200 annually. Mindy Free is available at $0 forever.',
+              text: 'Mindy Pro is $149/month for one user, month to month, and Mindy Free is $0. For a Bloomberg Government price, contact Bloomberg.',
             },
           },
           {
@@ -197,8 +197,8 @@ export default function BloombergGovernmentComparisonPage() {
             </div>
             <div className="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
               <div className="text-sm text-red-400 font-medium mb-1">Bloomberg Government</div>
-              <div className="text-4xl font-black text-white">$625<span className="text-lg text-slate-400">+/mo</span></div>
-              <div className="text-sm text-slate-400">$7,500-$14,000/year subscription</div>
+              <div className="text-4xl font-black text-white">Contact Bloomberg</div>
+              <div className="text-sm text-slate-400">Annual subscription</div>
             </div>
           </div>
 
@@ -279,9 +279,9 @@ export default function BloombergGovernmentComparisonPage() {
             </div>
             <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
               <div className="text-4xl mb-4">💰</div>
-              <h3 className="text-xl font-bold text-white mb-2">Save $5,700-$12,200/Year</h3>
+              <h3 className="text-xl font-bold text-white mb-2">A Price You Can See</h3>
               <p className="text-slate-400">
-                Mindy Pro at $1,788/yr vs BGOV at $7,500-$14,000/yr. That&apos;s serious money you can invest in proposal development.
+                Mindy Pro is $149/mo for 1 user. The price is on our site, and you can start without a sales call.
               </p>
             </div>
             <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
@@ -446,9 +446,9 @@ export default function BloombergGovernmentComparisonPage() {
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">How much cheaper is Mindy than Bloomberg Government?</h3>
+              <h3 className="text-white font-semibold mb-2">How much does Mindy cost?</h3>
               <p className="text-slate-400">
-                Significantly cheaper. Bloomberg Government costs $7,500-$14,000/year. Mindy Pro is $149/month ($1,788/year), saving you $5,700-$12,200 annually. Mindy Free is available at $0 forever.
+                Mindy Pro is $149/month for one user, month to month, and Mindy Free is $0. For a Bloomberg Government price, contact Bloomberg.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">
@@ -492,7 +492,7 @@ export default function BloombergGovernmentComparisonPage() {
             Ready for BD-Focused Intelligence at Small Business Pricing?
           </h2>
           <p className="text-xl text-slate-400 mb-8">
-            Join thousands of small businesses who chose purpose-built contract intelligence over expensive policy platforms.
+            Start with Mindy Free and see the opportunities that match your business.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

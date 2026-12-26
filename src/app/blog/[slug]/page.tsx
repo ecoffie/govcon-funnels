@@ -131,7 +131,7 @@ export default async function BlogPostPage({ params }: Props) {
           <section className="bg-slate-900 border border-green-600/30 rounded-2xl p-8 text-center">
             <h2 className="text-2xl font-bold text-white mb-3">Ready to Start Winning Contracts?</h2>
             <p className="text-slate-400 mb-6 max-w-xl mx-auto">
-              Join thousands of small businesses learning how to break into the $700+ billion federal marketplace.
+              Learn how to break into the $700+ billion federal marketplace.
             </p>
             <Link
               href="/free-course"
