@@ -28,6 +28,26 @@ describe('unsupported claims stay off the site', () => {
     expect(matching(/(helped|helping|working with) thousands of/i)).toEqual([]);
   });
 
+  it('no page says we taught thousands of businesses', () => {
+    // The 2025 count is community members, not students.
+    expect(matching(/(teaching|taught|trained) thousands of/i)).toEqual([]);
+  });
+
+  it('the Pipeline CRM page gives no unconfirmed CRM prices', () => {
+    // Salesforce's own page listed Starter Suite at $25 per user a month on 2026-12-26.
+    // Pipedrive's page could not be read, so no Pipedrive price is given.
+    const page = read(path.join('app', 'features', 'pipeline-crm', 'page.tsx'));
+    const row = page.split('\n').find((l) => l.includes("feature: 'Price per month'")) ?? '';
+    expect(row.match(/\$\d+/g)).toEqual(['$25', '$149']);
+  });
+
+  it('the Pipeline CRM page does not say Pro includes 3 users', () => {
+    // The number and its label sit on separate lines at the top of the page.
+    const page = read(path.join('app', 'features', 'pipeline-crm', 'page.tsx'));
+    expect(page).not.toMatch(/>3<\/div>\s*<div[^>]*>Users included/i);
+    expect(page).toMatch(/>1<\/div>\s*<div[^>]*>User on Pro/);
+  });
+
   it('no page gives the old Mindy Team price or plan limits', () => {
     // Team is $249 for 2 users up to $599 for 5. Pro is 1 user (Eric, 2026-12-26).
     // /pricing and /mi-free redirect, so nobody sees them.

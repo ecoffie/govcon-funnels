@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'About Eric Coffie — GovCon Giants',
     description:
-      'From everyday beginnings to teaching thousands of small businesses how to win federal contracts.',
+      'From everyday beginnings to teaching small businesses how to win federal contracts.',
     url: 'https://govcongiants.com/about',
     type: 'profile',
   },

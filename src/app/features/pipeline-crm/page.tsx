@@ -99,7 +99,7 @@ const comparisonData = [
   { feature: 'Agency intelligence', salesforce: false, pipedrive: false, gcg: true },
   { feature: 'Contractor database', salesforce: false, pipedrive: false, gcg: true },
   { feature: 'Set-aside tracking', salesforce: false, pipedrive: false, gcg: true },
-  { feature: 'Price per month', salesforce: '$300+', pipedrive: '$99+', gcg: '$149 (1 user)' },
+  { feature: 'Price per month', salesforce: 'From $25 per user', pipedrive: 'See Pipedrive', gcg: '$149 (1 user)' },
 ];
 
 const faqs = [
@@ -180,7 +180,7 @@ export default function PipelineCRMPage() {
 
           <p className="text-xl text-slate-400 mb-8 max-w-2xl mx-auto">
             Stop losing opportunities in spreadsheets. Our CRM is <span className="text-emerald-400 font-semibold">built for government contractors</span> —
-            with SAM.gov integration, win probability scoring, and team collaboration.
+            with SAM.gov integration, win probability scoring, and team collaboration on the Team plan.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -209,8 +209,8 @@ export default function PipelineCRMPage() {
               <div className="text-sm text-slate-500">Per month</div>
             </div>
             <div className="text-center">
-              <div className="text-2xl md:text-3xl font-black text-emerald-400">3</div>
-              <div className="text-sm text-slate-500">Users included</div>
+              <div className="text-2xl md:text-3xl font-black text-emerald-400">1</div>
+              <div className="text-sm text-slate-500">User on Pro</div>
             </div>
           </div>
         </div>
