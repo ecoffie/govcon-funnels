@@ -4,7 +4,7 @@ import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
   title: 'Best Government Contracting Software [2026] — Top 12 Tools Compared',
-  description: 'Compare the best government contracting software for small businesses. We reviewed GovWin, GovTribe, Federal Compass, and 9 more tools. See pricing, features, and who each is best for.',
+  description: 'Compare the best government contracting software for small businesses. We compared GovWin, GovTribe, Federal Compass, and 9 more tools. See pricing, features, and who each is best for.',
   path: '/best-government-contracting-software',
   keywords: [
     'best government contracting software',
@@ -333,15 +333,16 @@ export default function BestGovConSoftwarePage() {
           </h1>
 
           <p className="text-xl text-slate-400 mb-8">
-            We reviewed 12 government contracting platforms to help you find the right tool for your business.
+            We compared 12 government contracting platforms to help you find the right tool for your business.
             Pricing, features, and honest assessments — including who each tool is best for.
           </p>
 
           <div className="bg-slate-900 border border-slate-800 rounded-xl p-6 mb-8">
             <p className="text-slate-300 text-sm">
               <strong className="text-white">How we ranked:</strong> We evaluated each platform on pricing transparency,
-              small business focus, feature depth, ease of use, and value for money. Our team has hands-on experience
-              with each tool through demos, trials, and real-world usage.
+              small business focus, feature depth, ease of use, and value for money. Our team has used
+              GovWin IQ, GovTribe, HigherGov, EZGovOpps and SAM.gov. We compared the other six outside tools
+              from publicly available information.
             </p>
             <p className="text-slate-300 text-sm mt-3">
               <strong className="text-white">Disclosure:</strong> Mindy, ranked first here, is made by GovCon Giants,

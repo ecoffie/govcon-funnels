@@ -57,6 +57,18 @@ describe('software comparison pages', () => {
     expect(source('compare/bloomberg-government')).toContain('at least 75% lower cost');
   });
 
+  it('the ranking page claims use of only the five outside tools the team has used', () => {
+    // Confirmed by Eric, December 2026. Add a tool here only after someone on the team has used it.
+    const src = source('best-government-contracting-software').replace(/\s+/g, ' ');
+    expect(src).toContain(
+      'Our team has used GovWin IQ, GovTribe, HigherGov, EZGovOpps and SAM.gov. ' +
+        'We compared the other six outside tools from publicly available information.',
+    );
+    expect(src).not.toMatch(/hands-on experience|each tool through demos|We reviewed/i);
+    // Mindy + five used + six compared = every tool on the page.
+    expect(src.match(/ rank: \d+,/g)).toHaveLength(1 + 5 + 6);
+  });
+
   it('the ranking page names Mindy and says who makes it', () => {
     const src = source('best-government-contracting-software');
     expect(src).toContain("name: 'Mindy (by GovCon Giants)'");
