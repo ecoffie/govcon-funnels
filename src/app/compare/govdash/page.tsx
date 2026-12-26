@@ -3,8 +3,8 @@ import { generateSeo, SITE_URL } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
-  title: 'GovCon Giants vs GovDash [2026] — AI BD Tools Compared',
-  description: 'Compare GovCon Giants to GovDash. Transparent pricing and small business focus vs GovDash\'s enterprise AI BD enablement platform.',
+  title: 'Mindy vs GovDash [2026] — AI BD Tools Compared',
+  description: 'Compare Mindy to GovDash. Transparent pricing and small business focus vs GovDash\'s enterprise AI BD enablement platform.',
   path: '/compare/govdash',
   keywords: [
     'govdash alternative',
@@ -19,7 +19,7 @@ export const metadata = generateSeo({
 const comparisonData = [
   {
     feature: 'Pricing',
-    giants: { value: '$0-$499/mo', detail: 'Transparent tiers' },
+    giants: { value: '$149/mo', detail: 'Pro, public price' },
     competitor: { value: 'Custom', detail: 'Enterprise only' },
   },
   {
@@ -75,7 +75,7 @@ export default function GovDashComparisonPage() {
       <JsonLd data={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'GovCon Giants vs GovDash Comparison',
+        name: 'Mindy vs GovDash Comparison',
         url: `${SITE_URL}/compare/govdash`,
       }} />
 
@@ -87,7 +87,7 @@ export default function GovDashComparisonPage() {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-black mb-6 leading-tight">
-            <span className="text-white">GovCon Giants vs</span><br />
+            <span className="text-white">Mindy vs</span><br />
             <span className="text-indigo-400">GovDash</span>
           </h1>
 
@@ -99,8 +99,8 @@ export default function GovDashComparisonPage() {
 
           <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto mb-8">
             <div className="bg-green-500/10 border border-green-500/30 rounded-xl p-6">
-              <div className="text-sm text-green-400 font-medium mb-1">GovCon Giants</div>
-              <div className="text-4xl font-black text-white">$0-$499<span className="text-lg text-slate-400">/mo</span></div>
+              <div className="text-sm text-green-400 font-medium mb-1">Mindy</div>
+              <div className="text-4xl font-black text-white">$149<span className="text-lg text-slate-400">/mo</span></div>
               <div className="text-sm text-slate-400">Public pricing, start free</div>
             </div>
             <div className="bg-indigo-500/10 border border-indigo-500/30 rounded-xl p-6">
@@ -132,7 +132,7 @@ export default function GovDashComparisonPage() {
                 <tr className="border-b border-slate-800">
                   <th className="text-left py-4 px-4 text-slate-400 font-medium">Feature</th>
                   <th className="text-center py-4 px-4 bg-green-500/5">
-                    <span className="text-green-400 font-bold">GovCon Giants</span>
+                    <span className="text-green-400 font-bold">Mindy</span>
                   </th>
                   <th className="text-center py-4 px-4">
                     <span className="text-indigo-400 font-bold">GovDash</span>
@@ -175,7 +175,7 @@ export default function GovDashComparisonPage() {
 
           <div className="grid md:grid-cols-2 gap-8">
             <div className="bg-green-500/5 border border-green-500/30 rounded-xl p-6">
-              <h3 className="text-xl font-bold text-green-400 mb-4">GovCon Giants</h3>
+              <h3 className="text-xl font-bold text-green-400 mb-4">Mindy</h3>
               <p className="text-slate-300 mb-4">Built for small business federal contractors:</p>
               <ul className="space-y-2 text-slate-400">
                 <li className="flex items-start gap-2">
@@ -239,7 +239,7 @@ export default function GovDashComparisonPage() {
 
           <div className="grid md:grid-cols-2 gap-8">
             <div className="bg-slate-900 border border-green-500/30 rounded-xl p-6">
-              <h3 className="text-lg font-bold text-green-400 mb-4">Choose GovCon Giants if you:</h3>
+              <h3 className="text-lg font-bold text-green-400 mb-4">Choose Mindy if you:</h3>
               <ul className="space-y-3 text-slate-300">
                 <li className="flex items-start gap-2">
                   <span className="text-green-500">→</span>
@@ -317,7 +317,7 @@ export default function GovDashComparisonPage() {
             Small Business Intelligence. No Sales Call Required.
           </h2>
           <p className="text-xl text-slate-400 mb-8">
-            Start free today and see why small businesses choose GovCon Giants.
+            Start free today and see why small businesses choose Mindy.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -327,7 +327,7 @@ export default function GovDashComparisonPage() {
               Start Free Today
             </Link>
             <Link
-              href="/pricing"
+              href="https://getmindy.ai/pricing"
               className="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all border border-slate-700"
             >
               See All Pricing

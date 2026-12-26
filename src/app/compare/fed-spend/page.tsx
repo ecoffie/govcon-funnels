@@ -3,8 +3,8 @@ import { generateSeo, SITE_URL } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
-  title: 'GovCon Giants vs Fed-Spend [2026 Comparison] — More Comprehensive Intelligence',
-  description: 'Compare Mindy to Fed-Spend. Get agency pain points, 800+ SBLO contacts, 7,700+ forecasts, contractor database, and AI briefings. More data than Fed-Spend Pro.',
+  title: 'Mindy vs Fed-Spend [2026 Comparison] — More Comprehensive Intelligence',
+  description: 'Compare Mindy to Fed-Spend. Get agency pain points, 800+ SBLO contacts, agency forecasts, contractor database, and AI briefings. More data than Fed-Spend Pro.',
   path: '/compare/fed-spend',
   keywords: [
     'fed-spend alternative',
@@ -51,7 +51,7 @@ const comparisonData = [
   },
   {
     feature: 'Contractor Database',
-    giants: { value: '✓', detail: '3,500+ contractors' },
+    giants: { value: '✓', detail: 'Federal contractor profiles' },
     fedspend: { value: '✗', detail: 'Not included' },
   },
   {
@@ -61,7 +61,7 @@ const comparisonData = [
   },
   {
     feature: 'Forecast Intelligence',
-    giants: { value: '✓', detail: '7,700+ forecasts' },
+    giants: { value: '✓', detail: 'Agency forecasts' },
     fedspend: { value: 'Limited', detail: 'Basic forecasts' },
   },
   {
@@ -101,28 +101,13 @@ const comparisonData = [
   },
 ];
 
-const testimonials = [
-  {
-    quote: "Fed-Spend has great AI features, but we needed more data. The SBLO contacts and agency pain points in GovCon Giants give us a massive competitive advantage.",
-    author: "Capture Manager, Professional Services Firm",
-  },
-  {
-    quote: "We tried Fed-Spend but found the contractor database lacking. GovCon Giants has 3,500+ contractors and way more comprehensive forecasts.",
-    author: "Owner, 8(a) Construction Company",
-  },
-  {
-    quote: "The combination of opportunity alerts, forecasts, and actual contact info for SBLOs made GovCon Giants the clear winner for us.",
-    author: "BD Director, Small Defense Contractor",
-  },
-];
-
 export default function FedSpendComparisonPage() {
   return (
     <main className="min-h-screen bg-slate-950">
       <JsonLd data={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'GovCon Giants vs Fed-Spend Comparison',
+        name: 'Mindy vs Fed-Spend Comparison',
         description: 'Feature and pricing comparison between Mindy and Fed-Spend for federal contract research.',
         url: `${SITE_URL}/compare/fed-spend`,
         mainEntity: {
@@ -145,34 +130,34 @@ export default function FedSpendComparisonPage() {
         mainEntity: [
           {
             '@type': 'Question',
-            name: 'How does GovCon Giants compare to Fed-Spend for AI features?',
+            name: 'How does Mindy compare to Fed-Spend for AI features?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Both platforms use AI for opportunity matching and summaries. GovCon Giants goes further with AI-powered daily briefings that summarize your entire pipeline, market trends, and recommended actions. We also include AI-powered proposal tools (Content Reaper) not available in Fed-Spend.',
+              text: 'Both platforms use AI for opportunity matching and summaries. Mindy goes further with AI-powered daily briefings that summarize your entire pipeline, market trends, and recommended actions. We also include AI-powered proposal tools (Content Reaper) not available in Fed-Spend.',
             },
           },
           {
             '@type': 'Question',
-            name: 'What unique data does GovCon Giants have vs Fed-Spend?',
+            name: 'What unique data does Mindy have vs Fed-Spend?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'GovCon Giants includes several datasets not available in Fed-Spend: 800+ SBLO contacts with direct email/phone, 200+ agency pain points analysis, 3,500+ contractor database with past performance, and 7,700+ comprehensive forecasts from 50+ agency sources.',
+              text: 'Mindy includes several datasets not available in Fed-Spend: 800+ SBLO contacts with direct email/phone, 200+ agency pain points analysis, contractor database with past performance, and comprehensive agency forecasts.',
             },
           },
           {
             '@type': 'Question',
-            name: 'Is GovCon Giants more expensive than Fed-Spend?',
+            name: 'Is Mindy more expensive than Fed-Spend?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'GovCon Giants Mindy Pro is $149/month, which is comparable to Fed-Spend Pro ($49-$199/month depending on features). For the price, you get significantly more data: SBLO contacts, agency pain points, contractor database, and comprehensive forecasts that Fed-Spend doesn\'t offer.',
+              text: 'Mindy Pro is $149/month, which is comparable to Fed-Spend Pro ($49-$199/month depending on features). For the price, you get significantly more data: SBLO contacts, agency pain points, contractor database, and comprehensive forecasts that Fed-Spend doesn\'t offer.',
             },
           },
           {
             '@type': 'Question',
-            name: 'Can I switch from Fed-Spend to GovCon Giants?',
+            name: 'Can I switch from Fed-Spend to Mindy?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes. Both are month-to-month subscriptions with no long-term contracts. You can sign up for GovCon Giants Mindy Free to test it alongside Fed-Spend, then cancel Fed-Spend when ready. Contact support for migration assistance.',
+              text: 'Yes. Both are month-to-month subscriptions with no long-term contracts. You can sign up for Mindy Free to test it alongside Fed-Spend, then cancel Fed-Spend when ready. Contact support for migration assistance.',
             },
           },
           {
@@ -180,7 +165,7 @@ export default function FedSpendComparisonPage() {
             name: 'Which platform is better for small businesses?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Both are small business friendly. Fed-Spend offers good AI-powered opportunity tracking. GovCon Giants provides more comprehensive intelligence with SBLO contacts, agency pain points, contractor research, and built-in proposal tools — making it better for small businesses serious about winning contracts.',
+              text: 'Both are small business friendly. Fed-Spend offers good AI-powered opportunity tracking. Mindy provides more comprehensive intelligence with SBLO contacts, agency pain points, contractor research, and built-in proposal tools — making it better for small businesses serious about winning contracts.',
             },
           },
         ],
@@ -194,7 +179,7 @@ export default function FedSpendComparisonPage() {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-black mb-6 leading-tight">
-            <span className="text-white">GovCon Giants vs</span><br />
+            <span className="text-white">Mindy vs</span><br />
             <span className="text-red-500">Fed-Spend</span>
           </h1>
 
@@ -207,7 +192,7 @@ export default function FedSpendComparisonPage() {
           {/* Price Comparison Banner */}
           <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto mb-8">
             <div className="bg-green-500/10 border border-green-500/30 rounded-xl p-6">
-              <div className="text-sm text-green-400 font-medium mb-1">GovCon Giants Mindy Pro</div>
+              <div className="text-sm text-green-400 font-medium mb-1">Mindy Pro</div>
               <div className="text-4xl font-black text-white">$149<span className="text-lg text-slate-400">/mo</span></div>
               <div className="text-sm text-slate-400">Complete intelligence suite</div>
             </div>
@@ -241,7 +226,7 @@ export default function FedSpendComparisonPage() {
                   <th className="text-left py-4 px-4 text-slate-400 font-medium">Feature</th>
                   <th className="text-center py-4 px-4 bg-green-500/5 rounded-t-lg">
                     <div className="flex items-center justify-center gap-2">
-                      <span className="text-green-400 font-bold">GovCon Giants</span>
+                      <span className="text-green-400 font-bold">Mindy</span>
                     </div>
                   </th>
                   <th className="text-center py-4 px-4">
@@ -275,14 +260,14 @@ export default function FedSpendComparisonPage() {
         </div>
       </section>
 
-      {/* Why Choose GovCon Giants */}
+      {/* Why Choose Mindy */}
       <section className="py-16 px-6">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-white text-center mb-4">
-            Why Small Businesses Choose GovCon Giants Over Fed-Spend
+            Why Small Businesses Choose Mindy Over Fed-Spend
           </h2>
           <p className="text-slate-400 text-center mb-12 max-w-2xl mx-auto">
-            Fed-Spend offers solid AI-powered opportunity tracking. GovCon Giants provides comprehensive intelligence you need to win.
+            Fed-Spend offers solid AI-powered opportunity tracking. Mindy provides comprehensive intelligence you need to win.
           </p>
 
           <div className="grid md:grid-cols-3 gap-6">
@@ -302,29 +287,11 @@ export default function FedSpendComparisonPage() {
             </div>
             <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
               <div className="text-4xl mb-4">🏢</div>
-              <h3 className="text-xl font-bold text-white mb-2">3,500+ Contractor Database</h3>
+              <h3 className="text-xl font-bold text-white mb-2">Contractor Database</h3>
               <p className="text-slate-400">
                 Research competitors, find teaming partners, and identify incumbents. Includes past performance and contract history not available in Fed-Spend.
               </p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="py-16 px-6 bg-slate-900/50">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-white text-center mb-12">
-            What Users Say After Switching
-          </h2>
-
-          <div className="grid md:grid-cols-3 gap-6">
-            {testimonials.map((t, i) => (
-              <div key={i} className="bg-slate-900 border border-slate-800 rounded-xl p-6">
-                <blockquote className="text-slate-300 mb-4">&ldquo;{t.quote}&rdquo;</blockquote>
-                <div className="text-sm text-slate-500">— {t.author}</div>
-              </div>
-            ))}
           </div>
         </div>
       </section>
@@ -342,9 +309,9 @@ export default function FedSpendComparisonPage() {
               'AI-powered daily briefings',
               '200+ agency pain points',
               '800+ SBLO contacts with email/phone',
-              '7,700+ forecast opportunities',
+              'Agency forecasts',
               '5,000+ expiring contracts',
-              '3,500+ contractor database',
+              'Contractor database',
               'Pipeline CRM to track opportunities',
               'Federal Market Assassin research tool',
               'Content Reaper proposal tool',
@@ -432,14 +399,14 @@ export default function FedSpendComparisonPage() {
             {/* Team Tier */}
             <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8">
               <div className="text-blue-400 font-semibold mb-2">MI TEAM</div>
-              <div className="text-4xl font-black text-white mb-1">$499<span className="text-lg text-slate-400">/mo</span></div>
-              <div className="text-slate-500 mb-6">Up to 5 users</div>
+              <div className="text-4xl font-black text-white mb-1">$249<span className="text-lg text-slate-400">/mo</span></div>
+              <div className="text-slate-500 mb-6">For 2 users, add up to 5</div>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-center gap-2 text-slate-400">
                   <span className="text-green-500">✓</span> Everything in Core
                 </li>
                 <li className="flex items-center gap-2 text-slate-400">
-                  <span className="text-green-500">✓</span> 5 team member seats
+                  <span className="text-green-500">✓</span> 2 to 5 team member seats
                 </li>
                 <li className="flex items-center gap-2 text-slate-400">
                   <span className="text-green-500">✓</span> Team pipeline sharing
@@ -468,33 +435,33 @@ export default function FedSpendComparisonPage() {
 
           <div className="space-y-6">
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">How does GovCon Giants compare to Fed-Spend for AI features?</h3>
+              <h3 className="text-white font-semibold mb-2">How does Mindy compare to Fed-Spend for AI features?</h3>
               <p className="text-slate-400">
-                Both platforms use AI for opportunity matching and summaries. GovCon Giants goes further with AI-powered daily briefings that summarize your entire pipeline, market trends, and recommended actions. We also include AI-powered proposal tools (Content Reaper) not available in Fed-Spend.
+                Both platforms use AI for opportunity matching and summaries. Mindy goes further with AI-powered daily briefings that summarize your entire pipeline, market trends, and recommended actions. We also include AI-powered proposal tools (Content Reaper) not available in Fed-Spend.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">What unique data does GovCon Giants have vs Fed-Spend?</h3>
+              <h3 className="text-white font-semibold mb-2">What unique data does Mindy have vs Fed-Spend?</h3>
               <p className="text-slate-400">
-                GovCon Giants includes several datasets not available in Fed-Spend: 800+ SBLO contacts with direct email/phone, 200+ agency pain points analysis, 3,500+ contractor database with past performance, and 7,700+ comprehensive forecasts from 50+ agency sources.
+                Mindy includes several datasets not available in Fed-Spend: 800+ SBLO contacts with direct email/phone, 200+ agency pain points analysis, contractor database with past performance, and comprehensive agency forecasts.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">Is GovCon Giants more expensive than Fed-Spend?</h3>
+              <h3 className="text-white font-semibold mb-2">Is Mindy more expensive than Fed-Spend?</h3>
               <p className="text-slate-400">
-                GovCon Giants Mindy Pro is $149/month, which is comparable to Fed-Spend Pro ($49-$199/month depending on features). For the price, you get significantly more data: SBLO contacts, agency pain points, contractor database, and comprehensive forecasts that Fed-Spend doesn&apos;t offer.
+                Mindy Pro is $149/month, which is comparable to Fed-Spend Pro ($49-$199/month depending on features). For the price, you get significantly more data: SBLO contacts, agency pain points, contractor database, and comprehensive forecasts that Fed-Spend doesn&apos;t offer.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">Can I switch from Fed-Spend to GovCon Giants?</h3>
+              <h3 className="text-white font-semibold mb-2">Can I switch from Fed-Spend to Mindy?</h3>
               <p className="text-slate-400">
-                Yes. Both are month-to-month subscriptions with no long-term contracts. You can sign up for GovCon Giants Mindy Free to test it alongside Fed-Spend, then cancel Fed-Spend when ready. Contact support for migration assistance.
+                Yes. Both are month-to-month subscriptions with no long-term contracts. You can sign up for Mindy Free to test it alongside Fed-Spend, then cancel Fed-Spend when ready. Contact support for migration assistance.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">
               <h3 className="text-white font-semibold mb-2">Which platform is better for small businesses?</h3>
               <p className="text-slate-400">
-                Both are small business friendly. Fed-Spend offers good AI-powered opportunity tracking. GovCon Giants provides more comprehensive intelligence with SBLO contacts, agency pain points, contractor research, and built-in proposal tools — making it better for small businesses serious about winning contracts.
+                Both are small business friendly. Fed-Spend offers good AI-powered opportunity tracking. Mindy provides more comprehensive intelligence with SBLO contacts, agency pain points, contractor research, and built-in proposal tools — making it better for small businesses serious about winning contracts.
               </p>
             </div>
           </div>

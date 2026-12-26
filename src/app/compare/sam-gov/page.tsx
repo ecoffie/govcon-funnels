@@ -3,8 +3,8 @@ import { generateSeo, SITE_URL } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
-  title: 'GovCon Giants vs SAM.gov [2026] — Why Smart Contractors Use Both',
-  description: 'SAM.gov is free and essential, but limited. See how GovCon Giants adds AI alerts, agency intelligence, SBLO contacts, and pipeline tracking to complement your SAM.gov workflow.',
+  title: 'Mindy vs SAM.gov [2026] — Why Smart Contractors Use Both',
+  description: 'SAM.gov is free and essential, but limited. See how Mindy adds AI alerts, agency intelligence, SBLO contacts, and pipeline tracking to complement your SAM.gov workflow.',
   path: '/compare/sam-gov',
   keywords: [
     'sam.gov alternative',
@@ -50,7 +50,7 @@ const comparisonData = [
   },
   {
     feature: 'Forecast Data',
-    giants: { value: '✓', detail: '7,700+ forecasts' },
+    giants: { value: '✓', detail: 'Agency forecasts' },
     sam: { value: 'Limited', detail: 'Some agency data' },
   },
   {
@@ -86,8 +86,8 @@ export default function SamGovComparisonPage() {
       <JsonLd data={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'GovCon Giants vs SAM.gov Comparison',
-        description: 'How GovCon Giants complements SAM.gov for federal contract research.',
+        name: 'Mindy vs SAM.gov Comparison',
+        description: 'How Mindy complements SAM.gov for federal contract research.',
         url: `${SITE_URL}/compare/sam-gov`,
       }} />
 
@@ -99,7 +99,7 @@ export default function SamGovComparisonPage() {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-black mb-6 leading-tight">
-            <span className="text-white">GovCon Giants vs</span><br />
+            <span className="text-white">Mindy vs</span><br />
             <span className="text-blue-400">SAM.gov</span>
           </h1>
 
@@ -110,7 +110,7 @@ export default function SamGovComparisonPage() {
 
           <div className="bg-slate-900 border border-slate-800 rounded-xl p-6 max-w-2xl mx-auto mb-8">
             <p className="text-slate-300">
-              <strong className="text-white">Important:</strong> GovCon Giants complements SAM.gov — it doesn&apos;t replace it.
+              <strong className="text-white">Important:</strong> Mindy complements SAM.gov — it doesn&apos;t replace it.
               You still need SAM.gov for entity registration and official submissions. We add the intelligence layer that SAM.gov lacks.
             </p>
           </div>
@@ -207,7 +207,7 @@ export default function SamGovComparisonPage() {
                 <tr className="border-b border-slate-800">
                   <th className="text-left py-4 px-4 text-slate-400 font-medium">Feature</th>
                   <th className="text-center py-4 px-4 bg-green-500/5">
-                    <span className="text-green-400 font-bold">GovCon Giants</span>
+                    <span className="text-green-400 font-bold">Mindy</span>
                   </th>
                   <th className="text-center py-4 px-4">
                     <span className="text-blue-400 font-bold">SAM.gov</span>
@@ -252,7 +252,7 @@ export default function SamGovComparisonPage() {
             <div className="flex gap-4 items-start">
               <div className="w-8 h-8 rounded-full bg-green-500/20 text-green-400 font-bold flex items-center justify-center flex-shrink-0">1</div>
               <div>
-                <h3 className="text-white font-semibold mb-1">Discover with GovCon Giants</h3>
+                <h3 className="text-white font-semibold mb-1">Discover with Mindy</h3>
                 <p className="text-slate-400">Use our AI alerts and agency intelligence to identify opportunities early — before competitors.</p>
               </div>
             </div>
@@ -266,7 +266,7 @@ export default function SamGovComparisonPage() {
             <div className="flex gap-4 items-start">
               <div className="w-8 h-8 rounded-full bg-green-500/20 text-green-400 font-bold flex items-center justify-center flex-shrink-0">3</div>
               <div>
-                <h3 className="text-white font-semibold mb-1">Track in GovCon Giants</h3>
+                <h3 className="text-white font-semibold mb-1">Track in Mindy</h3>
                 <p className="text-slate-400">Manage your pipeline, notes, and follow-ups in our CRM. SAM.gov doesn&apos;t track your activity.</p>
               </div>
             </div>
@@ -316,7 +316,7 @@ export default function SamGovComparisonPage() {
               Start Free Today
             </Link>
             <Link
-              href="/pricing"
+              href="https://getmindy.ai/pricing"
               className="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all border border-slate-700"
             >
               View Pricing

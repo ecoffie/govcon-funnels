@@ -3,7 +3,7 @@ import { generateSeo, SITE_URL } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
-  title: 'GovCon Giants vs GovTribe [2026 Comparison] — Better Value for Small Business',
+  title: 'Mindy vs GovTribe [2026 Comparison] — Better Value for Small Business',
   description: 'Compare Mindy to GovTribe. Get federal contract intelligence, AI-powered briefings, and agency pain points. Free tier available.',
   path: '/compare/govtribe',
   keywords: [
@@ -56,7 +56,7 @@ const comparisonData = [
   },
   {
     feature: 'Contractor Profiles',
-    giants: { value: '✓', detail: '317K+ federal contractors' },
+    giants: { value: '✓', detail: 'Federal contractor profiles' },
     govtribe: { value: '✓', detail: 'Federal contractors' },
   },
   {
@@ -66,7 +66,7 @@ const comparisonData = [
   },
   {
     feature: 'Forecast Intelligence',
-    giants: { value: '✓', detail: '7,700+ forecasts' },
+    giants: { value: '✓', detail: 'Agency forecasts' },
     govtribe: { value: '✓', detail: 'Available' },
   },
   {
@@ -82,37 +82,22 @@ const comparisonData = [
   {
     feature: 'Free Tier',
     giants: { value: '✓', detail: 'Mindy Free forever' },
-    govtribe: { value: '14-day trial', detail: 'Then paid only' },
+    govtribe: { value: '7-day trial', detail: 'Then paid only' },
   },
   {
     feature: 'Starting Price',
-    giants: { value: '$149/mo', detail: 'Mindy Pro' },
-    govtribe: { value: '$112/mo', detail: '$1,350/yr (Launch)' },
+    giants: { value: '$149/mo', detail: 'Mindy Pro, or $1,490/yr' },
+    govtribe: { value: '$1,900/yr', detail: 'One seat, billed annually' },
   },
   {
     feature: 'Full-Feature Price',
-    giants: { value: '$149/mo', detail: 'Everything included' },
-    govtribe: { value: '$333/mo', detail: '$4,000/yr (Growth)' },
+    giants: { value: '$149/mo', detail: 'Pro, 1 user' },
+    govtribe: { value: '$2,100/yr', detail: 'GovTribe Pro, one seat' },
   },
   {
     feature: 'Contract Length',
     giants: { value: 'Month-to-month', detail: 'Cancel anytime' },
     govtribe: { value: 'Annual', detail: 'Yearly billing' },
-  },
-];
-
-const testimonials = [
-  {
-    quote: "The AI briefings alone justify the switch. GovTribe gave me data, GovCon Giants tells me what to do with it.",
-    author: "BD Manager, SDVOSB IT Services",
-  },
-  {
-    quote: "Agency pain points are gold for positioning. No other tool gives me that intelligence at any price.",
-    author: "Owner, 8(a) Professional Services",
-  },
-  {
-    quote: "I needed SBLO contacts to break into new agencies. GovTribe doesn't have that. Deal breaker.",
-    author: "Founder, HUBZone Contractor",
   },
 ];
 
@@ -122,7 +107,7 @@ export default function GovTribeComparisonPage() {
       <JsonLd data={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'GovCon Giants vs GovTribe Comparison',
+        name: 'Mindy vs GovTribe Comparison',
         description: 'Feature and pricing comparison between Mindy and GovTribe for federal contract research.',
         url: `${SITE_URL}/compare/govtribe`,
         mainEntity: {
@@ -147,7 +132,7 @@ export default function GovTribeComparisonPage() {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-black mb-6 leading-tight">
-            <span className="text-white">GovCon Giants vs</span><br />
+            <span className="text-white">Mindy vs</span><br />
             <span className="text-blue-500">GovTribe</span>
           </h1>
 
@@ -161,14 +146,14 @@ export default function GovTribeComparisonPage() {
           {/* Price Comparison Banner */}
           <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto mb-8">
             <div className="bg-green-500/10 border border-green-500/30 rounded-xl p-6">
-              <div className="text-sm text-green-400 font-medium mb-1">GovCon Giants Mindy Pro</div>
+              <div className="text-sm text-green-400 font-medium mb-1">Mindy Pro</div>
               <div className="text-4xl font-black text-white">$149<span className="text-lg text-slate-400">/mo</span></div>
               <div className="text-sm text-slate-400">Month-to-month • Full features</div>
             </div>
             <div className="bg-blue-500/10 border border-blue-500/30 rounded-xl p-6">
-              <div className="text-sm text-blue-400 font-medium mb-1">GovTribe Growth</div>
-              <div className="text-4xl font-black text-white">$333<span className="text-lg text-slate-400">/mo</span></div>
-              <div className="text-sm text-slate-400">$4,000/yr • Annual billing</div>
+              <div className="text-sm text-blue-400 font-medium mb-1">GovTribe</div>
+              <div className="text-4xl font-black text-white">$1,900<span className="text-lg text-slate-400">/yr</span></div>
+              <div className="text-sm text-slate-400">One seat • Annual billing</div>
             </div>
           </div>
 
@@ -242,7 +227,7 @@ export default function GovTribeComparisonPage() {
                   <th className="text-left py-4 px-4 text-slate-400 font-medium">Feature</th>
                   <th className="text-center py-4 px-4 bg-green-500/5 rounded-t-lg">
                     <div className="flex items-center justify-center gap-2">
-                      <span className="text-green-400 font-bold">GovCon Giants</span>
+                      <span className="text-green-400 font-bold">Mindy</span>
                     </div>
                   </th>
                   <th className="text-center py-4 px-4">
@@ -296,9 +281,9 @@ export default function GovTribeComparisonPage() {
             </div>
             <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
               <div className="text-4xl mb-4">💰</div>
-              <h3 className="text-xl font-bold text-white mb-2">Lower Entry Price</h3>
+              <h3 className="text-xl font-bold text-white mb-2">Larger Teams</h3>
               <p className="text-slate-400">
-                GovTribe Launch at $112/mo ($1,350/yr) is cheaper than our $149/mo if you only need basics and commit to annual.
+                GovTribe lists prices for six or more seats, at $1,200 per seat a year. Mindy Team covers up to five users, and larger teams need a custom quote.
               </p>
             </div>
             <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
@@ -308,24 +293,6 @@ export default function GovTribeComparisonPage() {
                 GovTribe has been around longer. If you need a proven track record, they have more years in market.
               </p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="py-16 px-6">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-white text-center mb-12">
-            Why Contractors Choose Us
-          </h2>
-
-          <div className="grid md:grid-cols-3 gap-6">
-            {testimonials.map((t, i) => (
-              <div key={i} className="bg-slate-900 border border-slate-800 rounded-xl p-6">
-                <blockquote className="text-slate-300 mb-4">&ldquo;{t.quote}&rdquo;</blockquote>
-                <div className="text-sm text-slate-500">— {t.author}</div>
-              </div>
-            ))}
           </div>
         </div>
       </section>
@@ -404,14 +371,14 @@ export default function GovTribeComparisonPage() {
             {/* Team Tier */}
             <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8">
               <div className="text-blue-400 font-semibold mb-2">MI TEAM</div>
-              <div className="text-4xl font-black text-white mb-1">$499<span className="text-lg text-slate-400">/mo</span></div>
-              <div className="text-slate-500 mb-6">Up to 5 users</div>
+              <div className="text-4xl font-black text-white mb-1">$249<span className="text-lg text-slate-400">/mo</span></div>
+              <div className="text-slate-500 mb-6">For 2 users, add up to 5</div>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-center gap-2 text-slate-400">
                   <span className="text-green-500">✓</span> Everything in Core
                 </li>
                 <li className="flex items-center gap-2 text-slate-400">
-                  <span className="text-green-500">✓</span> 5 team member seats
+                  <span className="text-green-500">✓</span> 2 to 5 team member seats
                 </li>
                 <li className="flex items-center gap-2 text-slate-400">
                   <span className="text-green-500">✓</span> Team pipeline sharing
@@ -440,10 +407,10 @@ export default function GovTribeComparisonPage() {
 
           <div className="space-y-6">
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">Is GovTribe cheaper than GovCon Giants?</h3>
+              <h3 className="text-white font-semibold mb-2">Is GovTribe cheaper than Mindy?</h3>
               <p className="text-slate-400">
-                GovTribe Launch ($112/mo) is cheaper than Mindy Pro ($149/mo), but requires annual commitment.
-                Our full features at $149/mo are cheaper than GovTribe Growth ($333/mo), and we offer month-to-month billing.
+                Not for one user. GovTribe lists $1,900 a year for one seat, billed annually.
+                Mindy Pro is $1,490 a year, or $149 a month with month-to-month billing.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">
@@ -456,7 +423,7 @@ export default function GovTribeComparisonPage() {
             <div className="bg-slate-900 rounded-xl p-6">
               <h3 className="text-white font-semibold mb-2">Can I try before committing?</h3>
               <p className="text-slate-400">
-                Yes. We have a free tier (Mindy Free) you can use forever. GovTribe offers a 14-day trial.
+                Yes. We have a free tier (Mindy Free) you can use forever. GovTribe offers a 7-day trial.
                 Our approach lets you test at your own pace without a ticking clock.
               </p>
             </div>

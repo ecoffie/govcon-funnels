@@ -200,6 +200,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/compare/bloomberg-government`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${SITE_URL}/compare/fedscout`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${SITE_URL}/compare/fed-spend`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${SITE_URL}/compare/ezgovopps`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${SITE_URL}/compare/govdash`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${SITE_URL}/compare/sam-gov`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${SITE_URL}/compare/sweetspot`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${SITE_URL}/best-government-contracting-software`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
     // SaaS Pages - Migration Guides
     { url: `${SITE_URL}/migration/govwin`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${SITE_URL}/migration/govtribe`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },

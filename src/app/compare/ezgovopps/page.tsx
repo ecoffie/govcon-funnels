@@ -3,8 +3,8 @@ import { generateSeo, SITE_URL } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
-  title: 'GovCon Giants vs EZGovOpps [2026] — Feature & Price Comparison',
-  description: 'Compare GovCon Giants to EZGovOpps for federal contract intelligence. Better pricing, AI briefings, and SBLO contacts vs EZGovOpps\' IDIQ tracking focus.',
+  title: 'Mindy vs EZGovOpps [2026] — Feature & Price Comparison',
+  description: 'Compare Mindy to EZGovOpps for federal contract intelligence. Better pricing, AI briefings, and SBLO contacts vs EZGovOpps\' IDIQ tracking focus.',
   path: '/compare/ezgovopps',
   keywords: [
     'ezgovopps alternative',
@@ -23,7 +23,7 @@ const comparisonData = [
   },
   {
     feature: 'Per-User Pricing',
-    giants: { value: '✗', detail: 'Unlimited seats' },
+    giants: { value: 'By plan', detail: 'Pro 1 user, Team 2 to 5' },
     competitor: { value: '✓', detail: 'Additional cost' },
   },
   {
@@ -48,7 +48,7 @@ const comparisonData = [
   },
   {
     feature: 'Forecast Intelligence',
-    giants: { value: '✓', detail: '7,700+ forecasts' },
+    giants: { value: '✓', detail: 'Agency forecasts' },
     competitor: { value: '✓', detail: 'Available' },
   },
   {
@@ -74,7 +74,7 @@ export default function EZGovOppsComparisonPage() {
       <JsonLd data={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'GovCon Giants vs EZGovOpps Comparison',
+        name: 'Mindy vs EZGovOpps Comparison',
         url: `${SITE_URL}/compare/ezgovopps`,
       }} />
 
@@ -86,7 +86,7 @@ export default function EZGovOppsComparisonPage() {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-black mb-6 leading-tight">
-            <span className="text-white">GovCon Giants vs</span><br />
+            <span className="text-white">Mindy vs</span><br />
             <span className="text-cyan-400">EZGovOpps</span>
           </h1>
 
@@ -98,9 +98,9 @@ export default function EZGovOppsComparisonPage() {
 
           <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto mb-8">
             <div className="bg-green-500/10 border border-green-500/30 rounded-xl p-6">
-              <div className="text-sm text-green-400 font-medium mb-1">GovCon Giants Mindy Pro</div>
+              <div className="text-sm text-green-400 font-medium mb-1">Mindy Pro</div>
               <div className="text-4xl font-black text-white">$1,788<span className="text-lg text-slate-400">/yr</span></div>
-              <div className="text-sm text-slate-400">Unlimited team members</div>
+              <div className="text-sm text-slate-400">1 user, billed monthly</div>
             </div>
             <div className="bg-cyan-500/10 border border-cyan-500/30 rounded-xl p-6">
               <div className="text-sm text-cyan-400 font-medium mb-1">EZGovOpps</div>
@@ -131,7 +131,7 @@ export default function EZGovOppsComparisonPage() {
                 <tr className="border-b border-slate-800">
                   <th className="text-left py-4 px-4 text-slate-400 font-medium">Feature</th>
                   <th className="text-center py-4 px-4 bg-green-500/5">
-                    <span className="text-green-400 font-bold">GovCon Giants</span>
+                    <span className="text-green-400 font-bold">Mindy</span>
                   </th>
                   <th className="text-center py-4 px-4">
                     <span className="text-cyan-400 font-bold">EZGovOpps</span>
@@ -198,8 +198,8 @@ export default function EZGovOppsComparisonPage() {
               <div className="text-3xl mb-4">💰</div>
               <h3 className="text-xl font-bold text-white mb-2">Better Value</h3>
               <p className="text-slate-400">
-                Save 34% or more compared to EZGovOpps. No per-user pricing means your whole team gets access
-                for one flat monthly fee.
+                Mindy Pro is $149 a month, or $1,490 a year, for one user. Team starts at $249 a month
+                for two users.
               </p>
             </div>
           </div>
@@ -263,7 +263,7 @@ export default function EZGovOppsComparisonPage() {
             Better Features. Better Price. Better Experience.
           </h2>
           <p className="text-xl text-slate-400 mb-8">
-            Try GovCon Giants free and see the difference for yourself.
+            Try Mindy free and see the difference for yourself.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -273,7 +273,7 @@ export default function EZGovOppsComparisonPage() {
               Start Free Today
             </Link>
             <Link
-              href="/pricing"
+              href="https://getmindy.ai/pricing"
               className="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all border border-slate-700"
             >
               View Pricing

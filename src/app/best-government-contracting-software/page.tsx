@@ -4,7 +4,7 @@ import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
   title: 'Best Government Contracting Software [2026] — Top 12 Tools Compared',
-  description: 'Compare the best government contracting software for small businesses. We reviewed GovWin, GovTribe, Federal Compass, and 9 more tools. See pricing, features, and who each is best for.',
+  description: 'Compare the best government contracting software for small businesses. We compared GovWin, GovTribe, Federal Compass, and 9 more tools. See pricing, features, and who each is best for.',
   path: '/best-government-contracting-software',
   keywords: [
     'best government contracting software',
@@ -36,32 +36,33 @@ interface Tool {
 const tools: Tool[] = [
   {
     rank: 1,
-    name: 'GovCon Giants',
-    bestFor: 'Small businesses on a budget',
-    pricing: '$0 - $499/mo',
-    pricingNote: 'Unlimited seats included',
+    name: 'Mindy (by GovCon Giants)',
+    bestFor: 'Small businesses focused on federal work',
+    pricing: '$149/mo',
+    pricingNote: 'Pro, 1 user. Team from $249/mo for 2 users',
     score: 9.2,
     pros: [
-      '90% cheaper than enterprise tools',
-      'AI-powered daily briefings',
-      '800+ SBLO contacts with emails',
-      '7,700+ forecast opportunities',
-      'No per-user pricing',
+      'AI-matched daily briefings',
+      'Works inside Claude, ChatGPT and Cursor',
+      'Expiring contracts up to 12 months out, with the current holder',
+      'Agency forecasts included',
+      'Public pricing and a 14-day Pro trial',
     ],
     cons: [
       'Newer platform (launched 2024)',
       'Less historical data than GovWin',
-      'API access coming soon',
+      'Federal only, no state or local bids',
+      'API and data feeds on Enterprise only',
     ],
-    url: '/pricing',
+    url: 'https://getmindy.ai',
     featured: true,
   },
   {
     rank: 2,
     name: 'GovWin IQ (Deltek)',
     bestFor: 'Large contractors with big budgets',
-    pricing: '$12,000 - $119,000/yr',
-    pricingNote: 'Per user pricing',
+    pricing: 'Contact Deltek',
+    pricingNote: 'Annual contract',
     score: 8.8,
     pros: [
       '150+ dedicated research analysts',
@@ -82,8 +83,8 @@ const tools: Tool[] = [
     rank: 3,
     name: 'GovTribe',
     bestFor: 'SAM.gov power users',
-    pricing: '$1,350 - $5,500/yr',
-    pricingNote: 'Per user pricing',
+    pricing: '$1,900 - $2,100/yr',
+    pricingNote: 'One seat, less per seat for teams',
     score: 8.2,
     pros: [
       'Excellent SAM.gov visualization',
@@ -127,7 +128,7 @@ const tools: Tool[] = [
     name: 'HigherGov',
     bestFor: 'Data-driven research',
     pricing: '$500 - $2,500/yr',
-    pricingNote: 'Per user pricing',
+    pricingNote: '1 user, or up to 10 users',
     score: 7.8,
     pros: [
       'Excellent data pages for SEO',
@@ -139,7 +140,7 @@ const tools: Tool[] = [
       'Limited pre-RFP intel',
       'No SBLO database',
       'Analysis tools basic',
-      'Per-user pricing',
+      'Starter plan covers 1 user',
     ],
     url: 'https://highergov.com',
     compareLink: '/compare/highergov',
@@ -206,7 +207,7 @@ const tools: Tool[] = [
       'Less data than established tools',
       'Focus on proposals over BD',
     ],
-    url: 'https://sweetspot.io',
+    url: 'https://www.sweetspot.so',
     compareLink: '/compare/sweetspot',
   },
   {
@@ -235,8 +236,8 @@ const tools: Tool[] = [
     rank: 10,
     name: 'FedScout',
     bestFor: 'Budget-conscious beginners',
-    pricing: 'Free - $99/mo',
-    pricingNote: 'Limited free tier',
+    pricing: 'Free - $500/mo',
+    pricingNote: 'Per company. Pro $20, Growth $100, Enterprise $500',
     score: 6.5,
     pros: [
       'Free tier available',
@@ -247,7 +248,7 @@ const tools: Tool[] = [
     cons: [
       'Limited data depth',
       'Basic features',
-      'No pipeline CRM',
+      'Full pipeline tracking starts at Growth',
       'Limited agency intel',
     ],
     url: 'https://fedscout.com',
@@ -324,7 +325,7 @@ export default function BestGovConSoftwarePage() {
       <section className="py-20 px-6">
         <div className="max-w-4xl mx-auto">
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-green-500/10 border border-green-500/30 rounded-full mb-6">
-            <span className="text-green-400 font-semibold text-sm">UPDATED MAY 2026</span>
+            <span className="text-green-400 font-semibold text-sm">UPDATED DECEMBER 2026</span>
           </div>
 
           <h1 className="text-4xl md:text-5xl font-black mb-6 leading-tight text-white">
@@ -332,15 +333,20 @@ export default function BestGovConSoftwarePage() {
           </h1>
 
           <p className="text-xl text-slate-400 mb-8">
-            We reviewed 12 government contracting platforms to help you find the right tool for your business.
+            We compared 12 government contracting platforms to help you find the right tool for your business.
             Pricing, features, and honest assessments — including who each tool is best for.
           </p>
 
           <div className="bg-slate-900 border border-slate-800 rounded-xl p-6 mb-8">
             <p className="text-slate-300 text-sm">
               <strong className="text-white">How we ranked:</strong> We evaluated each platform on pricing transparency,
-              small business focus, feature depth, ease of use, and value for money. Our team has hands-on experience
-              with each tool through demos, trials, and real-world usage.
+              small business focus, feature depth, ease of use, and value for money. Our team has used
+              GovWin IQ, GovTribe, HigherGov, EZGovOpps and SAM.gov. We compared the other six outside tools
+              from publicly available information.
+            </p>
+            <p className="text-slate-300 text-sm mt-3">
+              <strong className="text-white">Disclosure:</strong> Mindy, ranked first here, is made by GovCon Giants,
+              the publisher of this page. Prices for Mindy, GovTribe, HigherGov and FedScout were checked in December 2026.
             </p>
           </div>
 
@@ -507,7 +513,7 @@ export default function BestGovConSoftwarePage() {
                           : 'bg-slate-700 hover:bg-slate-600 text-white'
                       }`}
                     >
-                      {tool.featured ? 'Try Free' : 'Visit Site'} →
+                      {tool.featured ? 'See Mindy' : 'Visit Site'} →
                     </a>
                   </div>
                 </div>
@@ -526,9 +532,9 @@ export default function BestGovConSoftwarePage() {
             <div>
               <h3 className="text-xl font-bold text-white mb-3">1. Know Your Budget</h3>
               <p>
-                Government contracting software ranges from free (SAM.gov) to $119,000/year (GovWin enterprise).
+                Government contracting software ranges from free (SAM.gov) to annual enterprise contracts.
                 For most small businesses, spending $1,500-$5,000/year gets you excellent capability.
-                Avoid tools that charge per-user if you have a team — costs add up fast.
+                Check whether the price is per user, because costs add up as your team grows.
               </p>
             </div>
 
@@ -537,14 +543,14 @@ export default function BestGovConSoftwarePage() {
               <p>
                 Different tools excel at different things. If you need deep pre-RFP intelligence and have budget,
                 GovWin is hard to beat. If you want affordable daily intelligence with SBLO contacts for teaming,
-                GovCon Giants delivers more value per dollar. Know what features actually drive your wins.
+                Mindy is our pick. Know what features actually drive your wins.
               </p>
             </div>
 
             <div>
               <h3 className="text-xl font-bold text-white mb-3">3. Consider Your Stage</h3>
               <p>
-                <strong>New to GovCon?</strong> Start with free tools (SAM.gov, FedScout, GovCon Giants Free) to learn the landscape.
+                <strong>New to GovCon?</strong> Start with free tools (SAM.gov, FedScout, Mindy&apos;s free alerts) to learn the landscape.
                 <strong> Growing?</strong> Invest in a tool with alerts, pipeline tracking, and agency intelligence.
                 <strong> Scaling?</strong> Look for team features, CRM integration, and dedicated support.
               </p>
@@ -553,7 +559,7 @@ export default function BestGovConSoftwarePage() {
             <div>
               <h3 className="text-xl font-bold text-white mb-3">4. Test Before You Buy</h3>
               <p>
-                Every tool on this list offers either a free tier or free trial. Don&apos;t sign an annual contract
+                Many of these tools offer a free tier or a free trial, and others offer a demo. Don&apos;t sign an annual contract
                 without testing the platform with your actual NAICS codes and target agencies. The best tool
                 for you depends on your specific market.
               </p>
@@ -569,20 +575,20 @@ export default function BestGovConSoftwarePage() {
             Ready to Find Your Perfect Tool?
           </h2>
           <p className="text-xl text-slate-400 mb-8">
-            Start with GovCon Giants for free and see how we compare. No credit card required.
+            Try Mindy Pro free for 14 days. Card required, no charge until the trial ends.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
-              href="/mi-free"
+              href="https://getmindy.ai/pricing"
               className="px-8 py-4 bg-green-600 hover:bg-green-500 text-white rounded-xl font-bold text-lg transition-all"
             >
-              Start Free Today
+              See Mindy Pricing
             </Link>
             <Link
-              href="/pricing"
+              href="/mi-free"
               className="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all border border-slate-700"
             >
-              Compare Pricing
+              Get Free Alerts
             </Link>
           </div>
         </div>
