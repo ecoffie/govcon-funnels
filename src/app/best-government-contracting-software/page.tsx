@@ -61,8 +61,8 @@ const tools: Tool[] = [
     rank: 2,
     name: 'GovWin IQ (Deltek)',
     bestFor: 'Large contractors with big budgets',
-    pricing: '$12,000 - $119,000/yr',
-    pricingNote: 'Per user pricing',
+    pricing: 'Contact Deltek',
+    pricingNote: 'Annual contract',
     score: 8.8,
     pros: [
       '150+ dedicated research analysts',
@@ -532,7 +532,7 @@ export default function BestGovConSoftwarePage() {
             <div>
               <h3 className="text-xl font-bold text-white mb-3">1. Know Your Budget</h3>
               <p>
-                Government contracting software ranges from free (SAM.gov) to $119,000/year (GovWin enterprise).
+                Government contracting software ranges from free (SAM.gov) to annual enterprise contracts.
                 For most small businesses, spending $1,500-$5,000/year gets you excellent capability.
                 Check whether the price is per user, because costs add up as your team grows.
               </p>

@@ -3,16 +3,14 @@ import { generateSeo, SITE_URL } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
-  title: 'Mindy vs Deltek GovWin [2026]: Price and Features Compared',
-  description: 'Compare Mindy to Deltek GovWin. Get federal contract intelligence, agency pain points, and opportunity alerts at a fraction of the cost. No 12-month contracts.',
+  title: 'Mindy vs Deltek GovWin [2026]: Features and Contract Terms Compared',
+  description: 'Compare Mindy to Deltek GovWin, from a team that has used GovWin. Federal contract intelligence, agency pain points, and opportunity alerts for small businesses, month to month.',
   path: '/compare/deltek',
   keywords: [
     'deltek govwin alternative',
     'govwin competitor',
     'deltek alternative',
     'federal contract intelligence',
-    'govwin pricing',
-    'cheaper than govwin',
     'govwin vs',
     'government contracting tools',
   ],
@@ -80,9 +78,9 @@ const comparisonData = [
     govwin: { value: '✗', detail: 'No free option' },
   },
   {
-    feature: 'Monthly Pricing',
+    feature: 'Pricing',
     giants: { value: '$149/mo', detail: 'Mindy Pro' },
-    govwin: { value: '$6,000+/yr', detail: 'Annual only' },
+    govwin: { value: 'Contact Deltek', detail: 'Annual contract' },
   },
   {
     feature: 'Contract Length',
@@ -98,7 +96,7 @@ export default function DeltekComparisonPage() {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
         name: 'Mindy vs Deltek GovWin Comparison',
-        description: 'Feature and pricing comparison between Mindy and Deltek GovWin for federal contract research.',
+        description: 'Feature comparison between Mindy and Deltek GovWin for federal contract research.',
         url: `${SITE_URL}/compare/deltek`,
         mainEntity: {
           '@type': 'Product',
@@ -127,9 +125,8 @@ export default function DeltekComparisonPage() {
           </h1>
 
           <p className="text-xl text-slate-400 mb-8 max-w-2xl mx-auto">
-            Get <span className="text-green-400 font-semibold">80% of the features</span> at{' '}
-            <span className="text-green-400 font-semibold">about 30% of the cost</span>.
-            Built for small businesses who want to win government contracts without enterprise pricing.
+            <span className="text-green-400 font-semibold">Our team has used GovWin.</span>{' '}
+            We built Mindy for small businesses who want to win government contracts without an annual contract.
           </p>
 
           {/* Price Comparison Banner */}
@@ -141,7 +138,7 @@ export default function DeltekComparisonPage() {
             </div>
             <div className="bg-red-500/10 border border-red-500/30 rounded-xl p-6">
               <div className="text-sm text-red-400 font-medium mb-1">Deltek GovWin</div>
-              <div className="text-4xl font-black text-white">$6,000<span className="text-lg text-slate-400">+/yr</span></div>
+              <div className="text-4xl font-black text-white">Contact Deltek</div>
               <div className="text-sm text-slate-400">12-month contract required</div>
             </div>
           </div>
@@ -216,9 +213,9 @@ export default function DeltekComparisonPage() {
           <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
               <div className="text-4xl mb-4">💰</div>
-              <h3 className="text-xl font-bold text-white mb-2">Save $4,200+/Year</h3>
+              <h3 className="text-xl font-bold text-white mb-2">A Price You Can See</h3>
               <p className="text-slate-400">
-                Mindy Pro at $149/mo ($1,788/yr) vs GovWin at $6,000+/yr. That&apos;s money you can spend on proposals.
+                Mindy Pro is $149/mo for 1 user. The price is on our site, and you can start without a sales call.
               </p>
             </div>
             <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
@@ -378,10 +375,10 @@ export default function DeltekComparisonPage() {
 
           <div className="space-y-6">
             <div className="bg-slate-900 rounded-xl p-6">
-              <h3 className="text-white font-semibold mb-2">Is this really 80% of GovWin&apos;s features?</h3>
+              <h3 className="text-white font-semibold mb-2">Does Mindy do everything GovWin does?</h3>
               <p className="text-slate-400">
-                For small businesses, yes. We cover opportunity alerts, forecasts, expiring contracts, and agency intelligence.
-                GovWin has additional features like bid/capture management suites, but most small businesses don&apos;t need (or use) them.
+                No. Mindy covers opportunity alerts, forecasts, expiring contracts, and agency intelligence.
+                GovWin has additional features like bid/capture management suites. If you need those, look at GovWin.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">
@@ -394,7 +391,7 @@ export default function DeltekComparisonPage() {
             <div className="bg-slate-900 rounded-xl p-6">
               <h3 className="text-white font-semibold mb-2">What if I need more than 5 team members?</h3>
               <p className="text-slate-400">
-                Contact us for enterprise pricing. We offer custom plans for larger teams at rates still well below GovWin.
+                Contact us for enterprise pricing. We offer custom plans for larger teams.
               </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-6">

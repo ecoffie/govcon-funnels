@@ -48,13 +48,23 @@ describe('software comparison pages', () => {
     expect(source(page)).not.toMatch(/testimonial|<blockquote|What (Users|Switchers|BD Teams|\w+ Users) Say/i);
   });
 
-  it('cost claims match the yearly prices printed on the same page', () => {
-    const mindyYear = 149 * 12;
-    // GovWin is listed at $6,000+ a year, Bloomberg Government at $7,500 to $14,000.
-    expect(Math.round((mindyYear / 6000) * 100)).toBe(30);
-    expect(source('compare/deltek')).toContain('about 30% of the cost');
-    expect(1 - mindyYear / 7500).toBeGreaterThanOrEqual(0.75);
-    expect(source('compare/bloomberg-government')).toContain('at least 75% lower cost');
+  it.each(PAGES)('/%s makes no percentage or multiple claims about a competitor', (page) => {
+    // "80% of the features", "2% of the cost" and "10x more data" had nothing behind them.
+    expect(source(page)).not.toMatch(/\d+% (of|lower|less|cheaper|fewer|more)\b|\d+x more|fraction of the cost/i);
+  });
+
+  it('GovWin has no price on either page that covers it', () => {
+    // One page said $6,000+ and the other $12,000 to $119,000. Neither could be confirmed.
+    const deltek = source('compare/deltek');
+    const prices = deltek.match(/\$\d[\d,]*/g) ?? [];
+    expect([...new Set(prices)].sort()).toEqual(['$0', '$149', '$249']); // Mindy's own plans
+    expect(deltek).toContain('Our team has used GovWin.');
+
+    const ranking = source('best-government-contracting-software');
+    const entry = ranking.slice(ranking.indexOf("name: 'GovWin IQ (Deltek)'"), ranking.indexOf("name: 'GovTribe'"));
+    expect(entry).toContain("pricing: 'Contact Deltek'");
+    expect(entry).not.toMatch(/\$\d/);
+    expect(ranking).not.toContain('119,000');
   });
 
   it('the ranking page claims use of only the five outside tools the team has used', () => {

@@ -184,8 +184,7 @@ export default function BloombergGovernmentComparisonPage() {
           </h1>
 
           <p className="text-xl text-slate-400 mb-8 max-w-2xl mx-auto">
-            <span className="text-green-400 font-semibold">BD-focused intelligence</span> at{' '}
-            <span className="text-green-400 font-semibold">at least 75% lower cost</span>.
+            <span className="text-green-400 font-semibold">BD-focused intelligence</span>, month to month.
             Built for small businesses who need contract opportunities, not policy analysis.
           </p>
 

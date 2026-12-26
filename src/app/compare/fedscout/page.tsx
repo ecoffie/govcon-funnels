@@ -3,8 +3,8 @@ import { generateSeo, SITE_URL } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata = generateSeo({
-  title: 'Mindy vs FedScout [2026 Comparison] — More Data, Better Intelligence',
-  description: 'Compare Mindy to FedScout. Get agency pain points, SBLO contacts, agency forecasts, and AI briefings. More comprehensive than FedScout Free or Pro.',
+  title: 'Mindy vs FedScout [2026]: Features and Pricing Compared',
+  description: 'Compare Mindy to FedScout. Get agency pain points, SBLO contacts, agency forecasts, and AI briefings.',
   path: '/compare/fedscout',
   keywords: [
     'fedscout alternative',
@@ -174,8 +174,7 @@ export default function FedScoutComparisonPage() {
           </h1>
 
           <p className="text-xl text-slate-400 mb-8 max-w-2xl mx-auto">
-            Get <span className="text-green-400 font-semibold">10x more data</span> with{' '}
-            <span className="text-green-400 font-semibold">deeper intelligence</span>.
+            Get <span className="text-green-400 font-semibold">agency pain points, SBLO contacts and forecasts</span>.
             Built for small businesses who need more than basic opportunity alerts.
           </p>
 
@@ -263,7 +262,7 @@ export default function FedScoutComparisonPage() {
           <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
               <div className="text-4xl mb-4">📊</div>
-              <h3 className="text-xl font-bold text-white mb-2">10x More Data</h3>
+              <h3 className="text-xl font-bold text-white mb-2">More Than Alerts</h3>
               <p className="text-slate-400">
                 800+ SBLO contacts, 200+ agency pain points, agency forecasts, and 5,000+ expiring contracts. FedScout gives you opportunities; we give you intelligence.
               </p>
